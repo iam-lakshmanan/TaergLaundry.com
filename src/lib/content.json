@@ -1,0 +1,1191 @@
+{
+  "home": {
+    "title": "India's First Pocket-Sized Live Laundry",
+    "intro": "Taerg Laundry – SoftWash Wet Cleaning Studio brings professional, fabric-specific garment care to your doorstep — from careful cleaning and finishing to fresh, ready-to-wear delivery.",
+    "brands": [
+      "/images/06-1.webp",
+      "/images/10-1.webp",
+      "/images/09-1.webp",
+      "/images/08-1.webp",
+      "/images/07-1.webp",
+      "/images/05-1.webp",
+      "/images/04-1.webp",
+      "/images/03-1.webp",
+      "/images/02-1.webp",
+      "/images/01-1.webp",
+      "/images/12.webp",
+      "/images/11.webp",
+      "/images/13.webp",
+      "/images/14.webp"
+    ],
+    "equipment": [
+      "/images/01.webp",
+      "/images/02.webp",
+      "/images/03.webp",
+      "/images/04.webp"
+    ],
+    "faqs": [
+      {
+        "question": "What makes TAËRG different from a regular laundry?",
+        "answer": "TAËRG focuses on understanding the garment before cleaning it. We consider the fabric, colour, construction, detailing and care requirements before selecting the appropriate cleaning and finishing process."
+      },
+      {
+        "question": "What is Wet Cleaning?",
+        "answer": "Wet Cleaning is a professional water-based cleaning process that uses specialised equipment, controlled programs and professional cleaning products to care for garments according to their requirements."
+      },
+      {
+        "question": "What is SoftWash?",
+        "answer": "SoftWash is specialised wet-cleaning technology designed to provide controlled care for premium and delicate garments, with factors such as washing action, temperature and cleaning products carefully managed."
+      },
+      {
+        "question": "Do you care for premium, bridal and delicate garments?",
+        "answer": "Yes. TAËRG provides specialised care for premium clothing, bridal and wedding wear, traditional garments, executive wear and delicate fabrics. Each garment is assessed individually before cleaning."
+      },
+      {
+        "question": "How do I know which service my garment needs?",
+        "answer": "You don’t have to decide. Bring your garment to TAËRG or speak with our team, and we’ll help identify the appropriate care based on the garment and its requirements."
+      }
+    ]
+  },
+  "services": [
+    {
+      "slug": "premium-garment-care",
+      "title": "Premium Garment Care",
+      "summary": "Expert cleaning, careful handling and finishing for luxury garments.",
+      "image": "/images/models-posing-with-curtain-chinese-new-year-scaled.webp",
+      "hero": "/images/01-PREMIUM-GARMENT-CARE-1.webp",
+      "subtitle": "Exceptional Clothes Deserve Exceptional Care.",
+      "intro": "Designer clothing, delicate fabrics and finely constructed garments need more than routine cleaning. TAËRG provides specialised care based on the fabric, construction, detailing and finish of each garment.",
+      "label": "CARE FOR YOUR FINER WARDROBE",
+      "heading": "Special Garments. Special Attention.",
+      "categories": [
+        {
+          "title": "DESIGNER & LUXURY WEAR",
+          "text": "Premium and designer garments that require careful assessment before cleaning, treatment and finishing.",
+          "image": "/images/young-man-holding-hands-with-elegant-woman-going-down-steps-scaled.webp"
+        },
+        {
+          "title": "OCCASION WEAR",
+          "text": "Special-occasion dresses, gowns and statement pieces with delicate fabrics, detailing or construction.",
+          "image": "/images/araffe-groomsmen-traditional-indian-wedding-attire-standing-front-mirror-scaled.webp"
+        },
+        {
+          "title": "PREMIUM JACKETS & BLAZERS",
+          "text": "Structured garments that need thoughtful cleaning and professional finishing to maintain their shape and presentation.",
+          "image": "/images/trendy-fashion-portrait-businessman-with-confidence-creative-professional-studio-man-business-style-male-model-grey-background-with-pride-opportunity-designer-clothes.webp"
+        },
+        {
+          "title": "FINE & DELICATE FABRICS",
+          "text": "Silk, wool, cashmere, velvet and other delicate materials that require care based on their individual characteristics.",
+          "image": "/images/fashionable-girl-winter-knitted-clothes-1-scaled.webp"
+        }
+      ],
+      "concernHeading": "When the Garment Matters, So Does the Care.",
+      "concerns": [
+        {
+          "title": "DELICATE FABRICS",
+          "text": "Fine and delicate materials need a cleaning process selected around the individual garment."
+        },
+        {
+          "title": "STAIN CONCERNS",
+          "text": "A stain on a garment you value needs careful assessment and targeted treatment before cleaning."
+        },
+        {
+          "title": "EMBELLISHMENTS",
+          "text": "Beads, embroidery, trims and other detailing can require additional consideration during garment care."
+        },
+        {
+          "title": "COLOUR & FEEL",
+          "text": "Premium garments are often defined by their colour, feel and finish — details that deserve thoughtful care."
+        },
+        {
+          "title": "SHAPE & FIT",
+          "text": "Jackets, dresses and constructed garments need proper handling and finishing to maintain their intended appearance."
+        },
+        {
+          "title": "RIGHT CARE",
+          "text": "When a garment is expensive, delicate or difficult to replace, choosing the right cleaning process matters."
+        }
+      ],
+      "processHeading": "Care Starts with Understanding",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Finest Garments Deserve Better Care.",
+      "ctaText": "From designer clothing and delicate fabrics to garments you simply can't afford to get wrong, TAËRG picks them up from your doorstep, gives them the care they require, and delivers them back professionally finished."
+    },
+    {
+      "slug": "bridal-wedding-garment-care",
+      "title": "Ethnic & Wedding Care",
+      "summary": "Specialist care for gowns, lehengas, sherwanis and exquisite occasion wear.",
+      "image": "/images/araffes-blue-white-outfit-man-white-suit-scaled.webp",
+      "hero": "/images/05-ETHNIC-WEDDING-CARE.webp",
+      "subtitle": "Made for Celebrations. Cared for Beyond Them.",
+      "intro": "From silk sarees and lehengas to sherwanis and intricately embellished wedding wear, TAËRG provides specialised care for garments where fabric, detailing and finish matter.",
+      "label": "CELEBRATION & TRADITION",
+      "heading": "Care for Every Special Occasion.",
+      "categories": [
+        {
+          "title": "WEDDING SUITS",
+          "text": "Wedding suits and formal occasion wear that require careful cleaning and professional finishing to maintain their structure, shape and polished appearance.",
+          "image": "/images/groom-contemporary-suit-design.webp"
+        },
+        {
+          "title": "LEHENGAS & GOWNS",
+          "text": "Layered, embroidered and embellished garments that need considered cleaning and finishing.",
+          "image": "/images/weeding-pose-husband-wife-love-professional-photography-1-scaled.webp"
+        },
+        {
+          "title": "SHERWANIS & ETHNIC WEAR",
+          "text": "Sherwanis, kurtas, veshtis and traditional occasion wear cared for according to their fabric and construction.",
+          "image": "/images/araffe-dressed-white-turban-gold-necklace-scaled.webp"
+        },
+        {
+          "title": "BRIDAL & WEDDING WEAR",
+          "text": "Special garments with zari, embroidery, beadwork, sequins and intricate detailing that deserve individual attention.",
+          "image": "/images/bride-red-gold-sari-sitting-floral-arch-scaled.webp"
+        }
+      ],
+      "concernHeading": "Details That Need More Care.",
+      "concerns": [
+        {
+          "title": "FOOD & STAINS",
+          "text": "Food, makeup and celebration stains need to be assessed and treated according to the garment and fabric."
+        },
+        {
+          "title": "DELICATE FABRICS",
+          "text": "Shirts and uniforms often show dirt first around collars, cuffs and other high-contact areas."
+        },
+        {
+          "title": "EMBELLISHMENTS",
+          "text": "Beads, stones, sequins and decorative details can make conventional cleaning unsuitable."
+        },
+        {
+          "title": "COLOUR & APPEARANCE",
+          "text": "Rich colours, textures and finishes are often what make ethnic and wedding garments distinctive."
+        },
+        {
+          "title": "SHAPE & LAYERS",
+          "text": "Lehengas, gowns and structured ethnic wear can have multiple layers and complex construction that need careful handling."
+        },
+        {
+          "title": "ZARI & EMBROIDERY",
+          "text": "Intricate zari and embroidery require thoughtful handling throughout the cleaning process."
+        }
+      ],
+      "processHeading": "Everyday Laundry, Done Better.",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Special Garments. Picked Up & Cared For.",
+      "ctaText": "From treasured sarees and ethnic wear to bridal and wedding garments, TAËRG picks them up from your doorstep, provides specialised professional care, and delivers them back professionally finished."
+    },
+    {
+      "slug": "traditional-wear-care",
+      "title": "Traditional & Silk Care",
+      "summary": "Fabric-specific care for silk sarees, pattu sarees, veshtis and traditional wear.",
+      "image": "/images/woman-sari-stands-front-building-scaled.webp",
+      "hero": "/images/02-Traditional-Occasion-Wear.webp",
+      "subtitle": "Tradition Deserves Thoughtful Care.",
+      "intro": "From silk sarees and veshtis to traditional occasion wear, TAËRG provides specialised care that considers the fabric, weave, zari, detailing and finish of every garment.",
+      "label": "TRADITION & HERITAGE",
+      "heading": "Care for What You Treasure.",
+      "categories": [
+        {
+          "title": "SILK SAREES",
+          "text": "Kanchipuram, Banarasi and other silk sarees that require thoughtful care based on their weave, colour, zari and finish.",
+          "image": "/images/indian-girl-scaled.webp"
+        },
+        {
+          "title": "VESHTIS & DHOTIS",
+          "text": "Traditional veshtis, silk dhotis and ceremonial wear professionally cared for while considering their fabric and borders.",
+          "image": "/images/magnific_highend-south-indian-silk_TdC34EcVNR.webp"
+        },
+        {
+          "title": "KURTAS & ETHNIC WEAR",
+          "text": "Traditional kurtas, sets and occasion wear with different fabrics, embroidery and decorative detailing.",
+          "image": "/images/smiling-young-man-traditional-light-blue-kurta-outdoor-celebration-scaled.webp"
+        },
+        {
+          "title": "HERITAGE GARMENTS",
+          "text": "Special traditional garments valued for their craftsmanship, detailing or sentimental importance.",
+          "image": "/images/two-men-indian-attire-standing-each-other-scaled.webp"
+        }
+      ],
+      "concernHeading": "Delicate Details Need Better Care.",
+      "concerns": [
+        {
+          "title": "STAINS",
+          "text": "Food, oil, makeup and occasion stains need careful assessment before treatment."
+        },
+        {
+          "title": "SILK FABRICS",
+          "text": "Different silks vary in weave, texture and finish, making the right cleaning process important."
+        },
+        {
+          "title": "ZARI",
+          "text": "Metallic zari borders and detailing require careful consideration during cleaning and finishing."
+        },
+        {
+          "title": "COLOUR & APPEARANCE",
+          "text": "Repeated wear and cleaning can affect how everyday clothes look and feel."
+        },
+        {
+          "title": "EMBROIDERY",
+          "text": "Threadwork and decorative detailing can require additional attention throughout the care process."
+        },
+        {
+          "title": "FOLD & FINISH",
+          "text": "Sarees, veshtis and traditional garments need proper finishing and presentation after cleaning."
+        }
+      ],
+      "processHeading": "Tradition, Cared For.",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Traditions. Picked Up & Cared For.",
+      "ctaText": "From treasured silk sarees to veshtis and traditional occasion wear, TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+    },
+    {
+      "slug": "executive-wear-care",
+      "title": "Executive Wear Care",
+      "summary": "Professional cleaning and finishing for suits, jackets, shirts and formal wear.",
+      "image": "/images/woman-blue-suit-stands-front-white-wall-1-scaled.webp",
+      "hero": "/images/04-EXECUTIVE-WEAR-CARE-1.webp",
+      "subtitle": "Look Sharp. Stay Ready.",
+      "intro": "From everyday office shirts to tailored suits and blazers, TAËRG provides professional garment care designed to keep your workwear clean, crisp and ready for the day ahead.",
+      "label": "THE PROFESSIONAL WARDROBE",
+      "heading": "Care That Works as Hard as You Do.",
+      "categories": [
+        {
+          "title": "BUSINESS SUITS",
+          "text": "Tailored suits require considered cleaning and professional finishing to maintain their structure and polished appearance.",
+          "image": "/images/portrait-stylish-bearded-man-smiling-scaled.webp"
+        },
+        {
+          "title": "SHIRTS & TROUSERS",
+          "text": "Everyday office essentials that need regular cleaning, stain attention and a neat, professional finish.",
+          "image": "/images/slim-man-white-shirt-black-pants-poses-against-gray-background-generative-ai-scaled.webp"
+        },
+        {
+          "title": "BLAZERS & JACKETS",
+          "text": "Structured workwear that requires careful handling to maintain its shape, construction and presentation.",
+          "image": "/images/sophisticated-suits-blazers-collection-posters-scaled.webp"
+        },
+        {
+          "title": "PREMIUM WORKWEAR",
+          "text": "Formal dresses, waistcoats and refined professional clothing cared for according to their fabric and construction.",
+          "image": "/images/stylish-lightweight-bowling-vest-designed-comfort-ease-movement.webp"
+        }
+      ],
+      "concernHeading": "Looking Sharp Takes Care.",
+      "concerns": [
+        {
+          "title": "FOOD & DAILY STAINS",
+          "text": "Coffee, food and everyday workplace stains can leave professional clothing looking less than its best."
+        },
+        {
+          "title": "COLLARS & CUFFS",
+          "text": "High-contact areas on frequently worn shirts can quickly show visible dirt and marks."
+        },
+        {
+          "title": "CREASES",
+          "text": "Shirts, trousers and jackets need proper finishing to maintain a crisp, professional appearance."
+        },
+        {
+          "title": "SHAPE & STRUCTURE",
+          "text": "Suits and blazers depend on their construction and silhouette, making careful handling important."
+        },
+        {
+          "title": "FREQUENT WEAR",
+          "text": "Workwear is worn and cleaned regularly, increasing the importance of consistent garment care."
+        },
+        {
+          "title": "TIME & CONVENIENCE",
+          "text": "Daily shirts, uniforms and workwear need regular ironing to stay neat and presentable — adding another task to the everyday laundry routine."
+        }
+      ],
+      "processHeading": "Sharp Starts with Care.",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Workwear. Picked Up & Ready to Wear.",
+      "ctaText": "From Monday shirts and trousers to suits and blazers, TAËRG picks up your executive wear from your doorstep, professionally cares for it, and delivers it back clean, crisp and ready for work."
+    },
+    {
+      "slug": "daily-wear-care",
+      "title": "Daily Wear Laundry",
+      "summary": "Professional everyday laundry care that keeps garments fresh, clean and ready to wear.",
+      "image": "/images/woman-walks-with-packages-after-shopping-uses-tablet-scaled.webp",
+      "hero": "/images/03-DAILY-WEAR-LAUNDRY.webp",
+      "subtitle": "Everyday Clothes. Better Care.",
+      "intro": "From office wear and college outfits to school uniforms and everyday essentials, TAËRG makes daily laundry easier with professional cleaning, stain care and finishing.",
+      "label": "MADE FOR EVERYDAY LIFE",
+      "heading": "Whatever Your Day Looks Like, We’ll Take Care of the Laundry.",
+      "categories": [
+        {
+          "title": "OFFICE WEAR",
+          "text": "Shirts, trousers, kurtas, formal tops and everyday workwear — professionally cleaned and finished, ready for the working week.",
+          "image": "/images/handsome-working-man-checking-phone-scaled.webp"
+        },
+        {
+          "title": "COLLEGE & CASUAL WEAR",
+          "text": "T-shirts, jeans, tops, kurtas and everyday outfits that go through long days, travel, sweat and frequent use.",
+          "image": "/images/three-happy-students-walking-together-college-campus-scaled.webp"
+        },
+        {
+          "title": "SCHOOL UNIFORMS",
+          "text": "Shirts, trousers, skirts, pinafores and everyday school uniforms that need regular cleaning and a neat finish.",
+          "image": "/images/smiling-young-student-school-uniform-with-backpack-scaled.webp"
+        },
+        {
+          "title": "EVERYDAY WEAR",
+          "text": "Daily-use clothes, cottons, nightwear and comfortable essentials that form the most-used part of your wardrobe.",
+          "image": "/images/indian-woman-cafe-smile-smartphone-with-coffee-break-social-media-networking-as-university-student-female-person-internet-website-online-entertainment-fun-news-update.webp"
+        }
+      ],
+      "concernHeading": "Worn Often Means Washed Often.",
+      "concerns": [
+        {
+          "title": "FOOD & DAILY STAINS",
+          "text": "From coffee and lunch spills to unexpected stains, everyday clothes see it all."
+        },
+        {
+          "title": "COLLARS & CUFFS",
+          "text": "Shirts and uniforms often show dirt first around collars, cuffs and other high-contact areas."
+        },
+        {
+          "title": "FREQUENT WASHING",
+          "text": "Daily-use garments are cleaned more often, making the right care important."
+        },
+        {
+          "title": "COLOUR & APPEARANCE",
+          "text": "Repeated wear and cleaning can affect how everyday clothes look and feel."
+        },
+        {
+          "title": "THE WEEKLY LAUNDRY PILE",
+          "text": "Office clothes, uniforms, casuals and home wear can quickly turn into a never-ending routine."
+        },
+        {
+          "title": "IRONING & FINISHING",
+          "text": "Daily shirts, uniforms and workwear need regular ironing to stay neat and presentable — adding another task to the everyday laundry routine."
+        }
+      ],
+      "processHeading": "Everyday Laundry, Done Better.",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Laundry. Picked Up, Cared For & Delivered.",
+      "ctaText": "From everyday workwear to school uniforms and weekend casuals, TAËRG takes care of it all — from your doorstep and back."
+    },
+    {
+      "slug": "home-corporate-linen-care",
+      "title": "Home Linen Care",
+      "summary": "Professional care for bed linen, towels, table linen and corporate textiles. Keeping every piece fresh and clean.",
+      "image": "/images/white-towel-bed-decoration-with-white-bed-spread-with-large-picture-hotel-it-scaled.webp",
+      "hero": "/images/06-HOME-CORPORATE-LINEN-CARE-1.webp",
+      "subtitle": "Fresh Linen. Better Living.",
+      "intro": "From bedsheets and towels to table linen and other household textiles, TAËRG takes care of the everyday linen that keeps your home feeling fresh, clean and comfortable.",
+      "label": "AROUND YOUR HOME",
+      "heading": "Care for Every Corner of Your Home.",
+      "categories": [
+        {
+          "title": "BED LINEN",
+          "text": "Bedsheets, pillowcases, duvet covers and other regularly used bedding professionally cleaned and neatly finished.",
+          "image": "/images/pink-bed-linen-set-scaled.webp"
+        },
+        {
+          "title": "TOWELS & BATH LINEN",
+          "text": "Bath towels, hand towels and other frequently used linen that need regular, thorough cleaning.",
+          "image": "/images/stack-towels-with-flowers-them-flower-top-scaled.webp"
+        },
+        {
+          "title": "TABLE LINEN",
+          "text": "Tablecloths, runners, napkins and dining linen cared for according to their fabric and usage.",
+          "image": "/images/empty-table-with-tablecloth-copy-space-scaled.webp"
+        },
+        {
+          "title": "HOUSEHOLD & CORPORATE LINEN",
+          "text": "Everyday fabric essentials and household textiles that can quickly become part of a growing laundry routine.",
+          "image": "/images/managing-laundry-linen-services-hotel.webp"
+        }
+      ],
+      "concernHeading": "Keeping Linen Fresh Isn’t Simple.",
+      "concerns": [
+        {
+          "title": "BULKY LOADS",
+          "text": "Bedsheets, duvet covers and other large linen can be difficult to manage in an everyday laundry routine."
+        },
+        {
+          "title": "EVERYDAY STAINS",
+          "text": "Food, spills and regular use can leave household linen needing more attention than a routine wash."
+        },
+        {
+          "title": "FREQUENT USE",
+          "text": "Bedsheets, towels and everyday linen are used constantly and need regular cleaning to stay fresh."
+        },
+        {
+          "title": "DRYING SPACE",
+          "text": "Large sheets, towels and household linen can take up significant space and time to dry properly."
+        },
+        {
+          "title": "FOLDING & FINISHING",
+          "text": "Large pieces of linen can be inconvenient to iron, fold and keep neatly organised."
+        },
+        {
+          "title": "THE LINEN PILE",
+          "text": "From the bedroom to the bathroom and dining table, household linen can quickly turn into a sizeable weekly laundry load."
+        }
+      ],
+      "processHeading": "Home Linen, Made Easier.",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Linen. Picked Up & Delivered Fresh.",
+      "ctaText": "Skip the bulky loads and growing laundry pile. TAËRG picks up your home linen from your doorstep, professionally cares for it, and delivers it back clean, fresh and neatly finished."
+    },
+    {
+      "slug": "premium-curtain-care",
+      "title": "Premium Curtain Care",
+      "summary": "Specialist cleaning for curtains and drapes with strict attention to fabric, texture and finish.",
+      "image": "/images/background-red-silk-curtain-fabric-scaled.webp",
+      "hero": "/images/07-PREMIUM-CURTAIN-CARE-1.webp",
+      "subtitle": "Better Care for Every Drape.",
+      "intro": "From delicate sheers to heavy drapes and premium curtains, TAËRG provides professional curtain care based on the fabric, construction, lining and finish.",
+      "label": "CURTAINS & DRAPES",
+      "heading": "Care for Every Layer.",
+      "categories": [
+        {
+          "title": "PREMIUM CURTAINS",
+          "text": "Premium curtains and decorative window fabrics cared for according to their material, construction and finish.",
+          "image": "/images/elegant-black-velvet-curtains-with-gold-accents-luxurious-modern-living-room-interior-1-scaled.webp"
+        },
+        {
+          "title": "SHEERS & VOILES",
+          "text": "Lightweight and delicate window fabrics that require gentle handling during cleaning and finishing.",
+          "image": "/images/free-photo-view-photo-frames-with-home-decor-interior-design-scaled.webp"
+        },
+        {
+          "title": "HEAVY DRAPES",
+          "text": "Thick and heavy curtains that can be difficult to clean, dry and manage at home.",
+          "image": "/images/luxurious-elegant-curtains-closed-window-modern-home-decor-scaled.webp"
+        },
+        {
+          "title": "LINED CURTAINS",
+          "text": "Layered and lined curtains that require consideration of multiple fabrics and their individual care requirements.",
+          "image": "/images/curtains-interior-designcurtains-interior-designmodern-curtain-interior-3-d-illustration-scaled.webp"
+        }
+      ],
+      "concernHeading": "Curtains Need More Than a Quick Clean.",
+      "concerns": [
+        {
+          "title": "STAINS & MARKS",
+          "text": "Everyday handling, spills and environmental exposure can leave visible marks that need careful attention."
+        },
+        {
+          "title": "DUST BUILDUP",
+          "text": "Curtains are constantly exposed to airborne dust and particles that can settle deep within the fabric."
+        },
+        {
+          "title": "DELICATE FABRICS",
+          "text": "Sheers, fine fabrics and premium materials need cleaning suited to their individual characteristics."
+        },
+        {
+          "title": "COLOUR & TEXTURE",
+          "text": "The appearance of premium curtains depends on preserving their colour, texture and overall finish."
+        },
+        {
+          "title": "SIZE & WEIGHT",
+          "text": "Large curtains and heavy drapes can be difficult to wash, dry and handle using regular home laundry methods."
+        },
+        {
+          "title": "THE CLEANING HASSLE",
+          "text": "Removing, cleaning, drying and managing large curtains can turn into a time-consuming household task."
+        }
+      ],
+      "processHeading": "Curtain Care, Made Easier.",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Curtains. Picked Up & Cared For.",
+      "ctaText": "Skip the hassle of handling large curtains and heavy drapes. TAËRG picks them up from your doorstep, professionally cares for them, and delivers them back clean, fresh and neatly finished."
+    },
+    {
+      "slug": "premium-carpet-cleaning",
+      "title": "Premium Carpet Care",
+      "summary": "Professional deep cleaning for premium carpets and rugs to restore tone and texture.",
+      "image": "/images/cozy-living-room-with-intricate-oriental-rug-being-carefully-cleaned-scaled.webp",
+      "hero": "/images/08-PREMIUM-CARPET-CLEANING-1.webp",
+      "subtitle": "Deeper Care for Every Fibre.",
+      "intro": "From premium carpets and area rugs to delicate floor textiles, TAËRG provides professional care based on the fibre, weave, construction and condition of each piece.",
+      "label": "CARPETS & RUGS",
+      "heading": "Care from Fibre to Finish.",
+      "categories": [
+        {
+          "title": "PREMIUM CARPETS",
+          "text": "Premium carpets that require professional cleaning based on their fibres, construction and finish.",
+          "image": "/images/living-room-with-couch-coffee-table-with-rug-it.webp"
+        },
+        {
+          "title": "AREA RUGS",
+          "text": "Decorative and everyday rugs cared for according to their material, weave and individual cleaning requirements.",
+          "image": "/images/beige-brown-area-rug-living-room-scaled.webp"
+        },
+        {
+          "title": "HANDWOVEN RUGS",
+          "text": "Crafted rugs with distinctive fibres, colours and weaving that require thoughtful handling.",
+          "image": "/images/arafed-chair-living-room-with-fire-place-scaled.webp"
+        },
+        {
+          "title": "RUNNERS & FLOOR TEXTILES",
+          "text": "Frequently used floor textiles exposed to everyday foot traffic, dust and stains.",
+          "image": "/images/vacuuming-entryways-hallway-runners.webp"
+        }
+      ],
+      "concernHeading": "More Than What You See on the Surface.",
+      "concerns": [
+        {
+          "title": "STAINS & SPILLS",
+          "text": "Food, beverages and everyday accidents can leave visible stains that need targeted attention."
+        },
+        {
+          "title": "DEEP DUST",
+          "text": "Dust and fine particles can settle within carpet fibres beyond what regular surface cleaning removes."
+        },
+        {
+          "title": "HIGH-TRAFFIC DIRT",
+          "text": "Frequently used areas can accumulate more dirt and visible wear from regular foot traffic."
+        },
+        {
+          "title": "COLOUR & TEXTURE",
+          "text": "A carpet's appearance depends on its colour, texture, pile and weave — all of which deserve thoughtful care."
+        },
+        {
+          "title": "SIZE & HANDLING",
+          "text": "Large and heavy carpets can be difficult to clean, dry and manage at home."
+        },
+        {
+          "title": "DELICATE FIBRES",
+          "text": "Wool, silk and other premium fibres need cleaning appropriate to their individual characteristics."
+        }
+      ],
+      "processHeading": "Deeper Care. Thoughtfully Done.",
+      "steps": [
+        {
+          "title": "1. SORTED WITH CARE",
+          "text": "Different garments are assessed before cleaning."
+        },
+        {
+          "title": "2. PROFESSIONAL CLEANING",
+          "text": "Professional equipment and cleaning products for consistent everyday care."
+        },
+        {
+          "title": "3. STAIN ATTENTION",
+          "text": "Visible stains and problem areas are assessed before the main cleaning process."
+        },
+        {
+          "title": "4. CLEAN & FINISHED",
+          "text": "Your everyday clothes return clean, professionally finished and ready to wear."
+        }
+      ],
+      "ctaTitle": "Your Carpets. Picked Up & Cared For.",
+      "ctaText": "Skip the hassle of handling large and heavy carpets. TAËRG picks them up from your doorstep, professionally cares for them, and delivers them back clean and refreshed."
+    }
+  ],
+  "about": {
+    "blocks": [
+      "MORE THAN A NAME.",
+      "TAËRG = GREAT, REVERSED.",
+      "WORLD-CLASS LAUNDRY. RIGHT IN YOUR NEIGHBOURHOOD.",
+      "TAËRG is India’s 1st Pocket-Sized Live Laundry — a compact neighbourhood laundromat concept bringing world-class laundry technology and professional garment care closer to your doorstep. Powered by SoftWash WetCleaning, along with professional laundry and finishing technologies, TAËRG brings a completely different approach to everyday laundry and specialised garment care. From your daily wear to your most delicate, expensive and luxury garments, the objective remains the same:",
+      "THE RIGHT CARE FOR THE RIGHT FABRIC.",
+      "No more sending your finest garments somewhere far away and simply waiting for them to return. With TAËRG in your neighbourhood, professional laundry care becomes closer, smarter and more accessible.",
+      "HAVING TAËRG IN YOUR NEIGHBOURHOOD IS A BREATH OF FRESH AIR FOR YOUR FABRICS.",
+      "MEET SHOBANA PRABHU.",
+      "Founder, TAËRG Laundry",
+      "From Mannargudi in the Delta region of Tamil Nadu, Shobana Prabhu’s journey in the laundry industry began in 2021, when the world was battling COVID-19 and hygiene had become more important than ever. She saw one of the most overlooked struggles of student and hostel life — laundry — and introduced the idea of bringing a world-class laundry facility inside college campuses, making laundry more hygienic, organised and convenient while helping institutions improve water savings and laundry discipline.",
+      "The concept was a success. But for Shobana, it was only the beginning. After successfully serving institutions, she saw an opportunity to bring the same standards of professional care, technology and hygiene into everyday life — right into the neighbourhood. That vision gave birth to TAËRG. Today, TAËRG is redefining traditional laundry with India’s 1st Pocket-Sized Laundromat, equipped with World’s Best SoftWash WetCleaning, bringing world-class garment care closer to people — from everyday clothing to special, expensive and luxury garments."
+    ],
+    "images": [
+      "/images/unnamed.webp",
+      "/images/WhatsApp-Image-2026-11-02-at-12.05.29-PM.webp"
+    ]
+  },
+  "articles": [
+    {
+      "slug": "benefits-of-outsourcing-laundry",
+      "title": "Why outsourcing laundry is a most effective method for daily routine",
+      "date": "2026-04-27",
+      "image": "/images/young-woman-doing-laundry-laundromat-looks-camera-smiling-holding-clean-towels-hands-standing-near-washing-machines-washing-cleaning-launder-housewife-concept-scaled.webp",
+      "blocks": [
+        {
+          "type": "h1",
+          "text": "Why outsourcing laundry is a most effective method for daily routine"
+        },
+        {
+          "type": "h2",
+          "text": "Why Outsourcing Laundry Can Be the Best Approach to Making Your Life Simpler"
+        },
+        {
+          "type": "p",
+          "text": "How much time do you spend on your laundry chores?The majority of people think about the time that a washing machine takes. However, it does not cover only the time when you use the washing machine.There are many other processes involved in this chore.Sorting - Examining - Washing - Drying - Ironing - Folding - Putting everything in place - Repeat.This can become a constant cycle for families.This is why outsourcing your laundry tasks can be a good idea."
+        },
+        {
+          "type": "h1",
+          "text": "What Is Outsourcing Laundry All About?"
+        },
+        {
+          "type": "p",
+          "text": "Outsourcing laundry is an option that allows a professional service provider to handle the entire or partial laundry process of your clothes. In place of handling everything yourself, you entrust your clothes to a professional service provider and get them back after processing, based on the chosen service. The kind of services may involve cleaning, drying, ironing, finishing, folding, and packing."
+        },
+        {
+          "type": "h2",
+          "text": "Laundry Requires More Time Than We Think"
+        },
+        {
+          "type": "p",
+          "text": "Consider a family with school uniforms, work shirts, kidswear, and regular wear.● A laundry load is done● Another one starts● Now there is drying to be done● Following drying comes ironing● And then there is foldingEach individual activity seems simple, but in the aggregate, they eat up your personal time.1. Outsource to Get Your Time BackTime is one of the largest motivating factors for people who want to outsource repetitive chores within their house.Rather than spending that time on the chores, you can use it for:● Your family● Your work● Exercising● RestingAnything else that interests you, Even simply relaxing on weekends.2. It Can Help Make Things Easier in a Busy HouseholdA household with several members can have laundry becoming very complicated.This is because of:● School uniforms● Work clothes● Children’s clothes● Daytime clothes● Evening clothes● Bedsheets and other household fabricsMaintaining a laundry schedule will help make things easier.3. Professional Apparel CareGarments do not all require the same care procedure. Fabrics, color, construction, adornment, and stains can affect how garments should be cared for.With professional laundry care, such considerations can be taken into account prior to choosing a care process.4. Cleaning is Not All of Laundry CareCustomers aren't interested in only having their garments washed by a washing machine.They want their garments to be usable.Professional laundry care could include all the following processes in one go:Cleaning → Drying → Finishing → Ironing → Folding → Packing5. Pickup and Delivery Eliminates Another ChoreThe laundry service should not introduce another cumbersome chore.Pickup and delivery can eliminate the constant trips back and forth between your house and the laundry.The process becomes:Schedule pickup → Drop off clothes → Get them backThis can be especially beneficial for professionals and busy households.6. A Set Schedule Minimizes Impromptu Laundry Tasks\"Are my office shirts washed?\"\"Did we wash our uniforms for tomorrow?\"\"Is that dress dried?\"\"Who is ironing today?\"Such little things may unnecessarily cause stress. A set schedule of professional laundry service can help with better management of clothing.7. Outsourcing Doesn't Mean Not Taking ResponsibilityOutsourcing is something we do quite often with certain things.● Order meals● Arrange travel● Avail home maintenance● Seek help from experts in their fields● Even laundry can be considered in the same wayYou are not outsourcing the significance of looking after your clothes, You are outsourcing the repetitive task to a professional laundry service."
+        },
+        {
+          "type": "h3",
+          "text": "Who Are the Right People for Outsourcing Laundry?"
+        },
+        {
+          "type": "p",
+          "text": "When deciding on which professional laundry service to choose, take into account:Which cleaning processes are used?How do they evaluate your garments?Are pick-up and drop-off services offered?How do they deal with premium garments?Are their services appropriate for everyday and specialized garment needs?Is there clear communication about prices and their service process?A good quality laundry care service should be able to give you some insight into their process."
+        },
+        {
+          "type": "h2",
+          "text": "How TAERG Makes Every Day Laundry Simple"
+        },
+        {
+          "type": "p",
+          "text": "At TAERG Laundry, we aim at making garment care an easy part of your everyday schedule.Be it everyday clothing, school uniforms or premium garments, we strive to provide you with easy professional garment care experience. Instead of adjusting your schedule to fit in the laundry process, you can just include it into your scheduled services.You wear it. You live in it. We will take care of it.TAERG Laundry – Care Beyond Clean."
+        },
+        {
+          "type": "h4",
+          "text": "PROFESSIONAL GARMENT CARE"
+        },
+        {
+          "type": "h2",
+          "text": "Need Professional Care for Your Garment?"
+        },
+        {
+          "type": "p",
+          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+        },
+        {
+          "type": "h2",
+          "text": "Questions About Garment Care?"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is outsourcing laundry worth it?",
+          "answer": "Its value depends on your routine. For customers who spend significant time washing, drying, ironing and folding each week, outsourcing can reduce repetitive household work."
+        },
+        {
+          "question": "Is professional laundry only for premium clothing?",
+          "answer": "No. Professional laundry can be used for regular daily wear, workwear and uniforms as well as garments requiring specialised care."
+        },
+        {
+          "question": "Can I send everyday clothes to TAERG?",
+          "answer": "TAERG provides garment-care solutions covering everyday clothing as well as specialised garment requirements."
+        },
+        {
+          "question": "Does outsourcing laundry save time?",
+          "answer": "It can reduce the personal time required for sorting, cleaning, drying, ironing and folding depending on the service selected."
+        },
+        {
+          "question": "Can laundry pickup be scheduled?",
+          "answer": "Pickup and delivery services can make outsourcing more convenient by reducing the need for separate drop-off and collection trips."
+        },
+        {
+          "question": "How often should I outsource laundry?",
+          "answer": "There is no single schedule suitable for everyone. Weekly or other regular schedules can be chosen based on household size and clothing requirements."
+        },
+        {
+          "question": "Where can I find a professional laundry service in West Mogappair?",
+          "answer": "TAERG Laundry serves West Mogappair, Chennai, with professional garment-care and convenient pickup and delivery options."
+        }
+      ],
+      "minutes": 5
+    },
+    {
+      "slug": "laundromat-lifestyle-change-india",
+      "title": "How laundromat is getting part of a lifestyle shift in India",
+      "date": "2026-04-27",
+      "image": "/images/young-couple-enjoying-conversation-laundromat-sunny-afternoon-scaled.webp",
+      "blocks": [
+        {
+          "type": "h1",
+          "text": "How laundromat is getting part of a lifestyle shift in India"
+        },
+        {
+          "type": "h2",
+          "text": "How Laundromats Are Becoming Part of the Lifestyle Change in India"
+        },
+        {
+          "type": "p",
+          "text": "The way we live in India is changing, and so does the approach to handling regular household chores. Ordering groceries and meals through apps, using transport applications and hiring home services are just some examples of what convenience means to our generation today. Laundry is starting to join that list too. Traditionally, washing clothes was considered an unavoidable household chore.But today people begin to treat laundry differently. The question isn't anymore: Can I wash my clothes at home? But more often: Should I waste my time washing, drying, ironing and folding my clothes every week? And this is changing the role of modern laundromats and professional garment care services in India significantly."
+        },
+        {
+          "type": "h1",
+          "text": "What Is a Modern Laundromat?"
+        },
+        {
+          "type": "p",
+          "text": "A modern laundromat is not just a facility for clothes washing. Modern laundry services include all stages of garment care, such as: Sorting → Stain Assessment → Cleaning → Drying → Finishing → Ironing → Folding → Packing Specialized cleaning may be provided depending on the specific garment and the service provider. Therefore, a modern laundromat is not limited to cleaning, but provides its clients with convenience and professional garment management."
+        },
+        {
+          "type": "h2",
+          "text": "Why People Are Changing Their Approach to Laundry in India"
+        },
+        {
+          "type": "p",
+          "text": "People are getting busier. Office employees may spend most of their working days working in an office or commuting. Parents have both their work and children with a number of things to take care about. Young professionals living alone may have little or no opportunity to wash and iron their clothes. Meanwhile, the laundry doesn't stop. That is why delegating household chores to someone else becomes increasingly popular.Professional laundry services help you get rid of another recurring task from your schedule"
+        },
+        {
+          "type": "h3",
+          "text": "Laundry Is More Than Cleaning Clothes"
+        },
+        {
+          "type": "p",
+          "text": "Washing machine can complete the washing cycle by itself. But what about everything else? These need to be: ● Sorted properly. ● Checked for any staining. ● Washed. ● Taken out of the washing machine. ● Dried. ● Ironed or treated. ● Folded. ● Organized. This task, when extrapolated for an entire family, can be quite a recurring burden. Professional Laundry Services integrate many of these steps into one process. Convenience Has Become Part of Our Modern Lives Modern consumers are already outsourcing many of these daily tasks."
+        },
+        {
+          "type": "p",
+          "text": "Meals can be delivered. Grocery can be ordered to your doorstep. Taxis can be booked instantly. Home services can be booked online. Professional laundry services naturally fit into this modern convenience-oriented paradigm. In lieu of organizing your day around doing laundry, you can organize your laundry around your day."
+        },
+        {
+          "type": "h2",
+          "text": "Pickup & Delivery Makes Professional Laundry Easier"
+        },
+        {
+          "type": "p",
+          "text": "Professional laundry services become significantly more convenient once the consumer does not have to constantly commute in order to drop-off and pick-up their laundry. With Pickup & Delivery, the process becomes: Booking → Handover → Professional Laundry → Delivery Professional laundry becomes significantly easier to include into a weekly routine for working professionals and families alike."
+        },
+        {
+          "type": "p",
+          "text": "Wardrobes Have Changed Too Modern wardrobes tend to be diverse. One family may have: ● Everyday cotton clothes ● Premium shirts ● Office wear ● Blazers ● School uniforms ● Kids clothes ● Silk sarees ● Lehengas ● Designer dresses ● Sports gear ● Footwear and accessories Different fabrics, colors, types of garment construction and embellishments can all have different needs. Treating each garment the same way may sometimes not be appropriate. Professional garment care starts with understanding the garment and not with selecting one single process for all."
+        },
+        {
+          "type": "h2",
+          "text": "Home Laundry vs Professional Garment Care"
+        },
+        {
+          "type": "p",
+          "text": "Home laundry is often a practical method of washing garments for many. Professional garment care has a completely different role.It becomes necessary when the consumer wants to outsource their complete laundry process or when they want their garments to be assessed and cleaned using specialized techniques. It should be noted here that the important difference is not between home and professional. The important difference is between choosing a process that is right for the garment and convenient for the customer."
+        },
+        {
+          "type": "h2",
+          "text": "Laundromats in the Modern Indian Context"
+        },
+        {
+          "type": "p",
+          "text": "As it becomes clear, the benefit of professional laundry is not just about getting your clothes cleaned. Professional laundry can: ● Save you time from doing repetitive laundry chores. ● Reduce the amount of weekly washing and ironing. ● Help you handle large family laundry loads. ● Access specialized professional garment care processes. ● Organize workwear ● Maintain your work clothes and uniforms in good order. ● Utilize pickup and delivery facilities. ● Establish more reliable laundry schedules. ● Ultimately, modern-day laundry services are marketing a highly valuable commodity: ● Time and convenience."
+        },
+        {
+          "type": "h2",
+          "text": "Why Chennai is Prepared for Modern Laundry Services"
+        },
+        {
+          "type": "p",
+          "text": "Given the hectic schedule in a city like Chennai, work commitments, travel requirements, school routines and family duties may result in very little spare time for the household. Laundry and garment care services can form an integral part of this evolving urban life. For any customer looking for laundry services in Chennai, particularly in the West Mogappair area and its vicinity, convenience, professionalism and efficiency are now key criteria."
+        },
+        {
+          "type": "h2",
+          "text": "The Vision of Modern Garment Care at TAERG"
+        },
+        {
+          "type": "p",
+          "text": "Here at TAERG Laundry, our philosophy is not just to do more laundry. It is to understand how garment care can be incorporated into daily life seamlessly. Whether it is your regular wear, school uniform or premium clothes that require special treatment, TAERG is creating a modern garment care experience around convenience and efficiency. As lifestyles change, so can the way you take care of your clothes."
+        },
+        {
+          "type": "p",
+          "text": "TAERG Laundry - More than just clean laundry.Are you looking for professional garment care in West Mogappair, Chennai? Browse through TAERG Laundry."
+        },
+        {
+          "type": "h4",
+          "text": "PROFESSIONAL GARMENT CARE"
+        },
+        {
+          "type": "h2",
+          "text": "Need Professional Care for Your Garment?"
+        },
+        {
+          "type": "p",
+          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+        },
+        {
+          "type": "h2",
+          "text": "Questions About Garment Care?"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is a laundromat?",
+          "answer": "It is a place which mainly specializes in laundry and garment care services. Depending on the\nkind of business model, these can range from washing, drying, ironing, folding and professional\ngarment care services along with pick-up and delivery."
+        },
+        {
+          "question": "Why are professional laundry services getting relevant in India?",
+          "answer": "This can be attributed to changes in work timings, urban living and growing demands for household services among others."
+        },
+        {
+          "question": "Are professional laundry services only meant for fancy clothes?",
+          "answer": "No. Professional laundry can be used for regular clothes, uniforms, workwear and others, with specialized cleaning processes being employed as per the requirement of the garment"
+        },
+        {
+          "question": "What makes professional laundry service different from home washing of clothes?",
+          "answer": "Professional service will take care of multiple steps such as assessment of the garment, cleaning, drying, finishing and folding while enabling you to outsource all of it."
+        },
+        {
+          "question": "Can families use professional laundry on a regular basis?",
+          "answer": "Yes. Families can make professional laundry a part of their weekly routine, based on their\nclothing needs."
+        },
+        {
+          "question": "Does TAERG offer pick up and delivery service?",
+          "answer": "TAERG provides convenient pick-up and delivery services enabling customers to make professional laundry a part of their weekly routine."
+        },
+        {
+          "question": "Where is TAERG Laundry located?",
+          "answer": "TAERG Laundry serves customers in West Mogappair, Chennai, providing professional garment care services for their daily and premium clothing needs."
+        }
+      ],
+      "minutes": 6
+    },
+    {
+      "slug": "school-uniform-laundry-service",
+      "title": "Why TaErG is focusing on school uniforms as a segment to ease our daily routine for parents.",
+      "date": "2026-04-27",
+      "image": "/images/mother-with-daughter-doing-laundry-self-serviece-laundrette-scaled.webp",
+      "blocks": [
+        {
+          "type": "h1",
+          "text": "Why TaErG is focusing on school uniforms as a segment to ease our daily routine for parents"
+        },
+        {
+          "type": "h2",
+          "text": "Why TAERG Is Targeting School Uniforms to Simplify Parents’ Day-to-Day Life"
+        },
+        {
+          "type": "p",
+          "text": "For children, a school uniform is just another article of clothing they put on for going to school. But for parents, it means: Washing it – Getting rid of stains – Drying it – Ironing it – Making sure that it is ready – Repeating.And again next morning it will have to be ready. School uniform care is one of the most repetitive tasks in the families’ laundry list. This is exactly the reason why TAERG is targeting school uniforms as a separate category.The School Morning Starts Last Night A good start of the day at school starts long before the actual day arrives. ➔ Packing up books ➔ Arranging lunch ➔ Ensuring shoes are ready ➔ Filling up water bottles ➔ Making sure that uniform is clean, dry, ironed and ready In cases where parents work or where there are more than one school-going child in the family, this adds yet another routine task in their already busy schedule.What Happens to School Uniforms Everyday? ● Consider the average school day ● Students move around ● Attend classes ● Enjoy breaks ● Take part in games and other activities ● Eat snacks and lunches ● Walk through dusty areas outside So the uniform can experience: ● Sweat ● Dust ● Food stains ● Mud ● Ink ● Daily dirt The same clothes need to go back into the wardrobe for the next school day."
+        },
+        {
+          "type": "h1",
+          "text": "Why Frequent Washing Requires Proper Garment Care"
+        },
+        {
+          "type": "p",
+          "text": "School uniforms are not like garments that are used sporadically. Uniforms are used and washed throughout the whole school year. This means that a proper washing regimen is very important. Different factors like fabric, colors, stains and garment construction can affect the washing procedure. Professional garment care of school uniforms must include cleaning and proper garment handling.Washing Is Not EnoughWhat a parent doesn’t want is a uniform that is just “washed”. What a parent needs is a uniform that is: Clean + Dry + Finished + Ironed + Ready to Wear That’s where the post-washing part comes into play. If the cleaning, drying, and finishing are coordinated, it helps the service take away several repetitive chores from the parent’s list.Why It Could Help Parents at WorkWorking parents are faced with other activities in the evening, including doing homework, cooking dinner, preparing for the following day, and managing their household chores. Ironing and washing add to the long list of things to do in the evenings.More Kids Means More Cycles in Professional Uniform CareOne child has their uniforms, sports uniforms, or activity-based clothing. With two or more children, the amount of clothes multiplies rapidly. A standard process for professional uniform care can help parents streamline their efforts. Pick-up and Delivery Makes Uniform Care Convenient Convenience does matter. If a parent needs to make an additional run in order to deal with their uniforms, some of the convenience becomes lost. The pick-up and delivery model of professional uniform care helps make it convenient to incorporate into the family’s weekly routine."
+        },
+        {
+          "type": "h2",
+          "text": "Why TAERG Focuses on School Uniforms"
+        },
+        {
+          "type": "p",
+          "text": "At TAERG, we strive to see beyond the laundry and see the human being it belongs to. In this case, it is a parent dealing with: ➔ Work ➔ Children ➔ School ➔ Food ➔ Commutes ➔ Homework ➔ Housework And amidst all of this – laundry.Instead of asking: \"Can we do school uniforms?\" TAERG asks: \"Can professional uniform care make a parent's week easier?\" It is the overarching concept behind our focus on this segment. A Simpler School Week for You to Imagine. Imagine having the incorporation of uniform care in a scheduled process. ➔ Fewer nights spent washing the uniforms. ➔ Fewer nights spent wondering whether tomorrow's uniform has dried. ➔ Fewer instances of ironing the uniform prior to taking the school bus. ➔ One less chore in your daily routine."
+        },
+        {
+          "type": "h3",
+          "text": "This is the convenience that TAERG seeks to offer you."
+        },
+        {
+          "type": "p",
+          "text": "Beyond the School Uniforms. The dedication of TAERG towards uniforms comes with a greater philosophy. An efficient laundry service doesn’t only ask the question of what they can wash for the customers, They also ask the question of “what aspect of the customer’s routine can we simplify?” In the case of parents, the answer lies in school uniforms. Less laundry pressure. More organised mornings. TAERG Laundry — Care Beyond Clean."
+        },
+        {
+          "type": "h4",
+          "text": "PROFESSIONAL GARMENT CARE"
+        },
+        {
+          "type": "h2",
+          "text": "Need Professional Care for Your Garment?"
+        },
+        {
+          "type": "p",
+          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+        },
+        {
+          "type": "h2",
+          "text": "Questions About Garment Care?"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can school uniforms be professionally laundered?",
+          "answer": "Many school uniforms can be professionally cleaned. The appropriate method depends on the garment's fabric, colours, construction and care instructions."
+        },
+        {
+          "question": "How often should school uniforms be washed?",
+          "answer": "This depends on how often the uniform is worn, school activities, weather, visible dirt and the school's uniform schedule."
+        },
+        {
+          "question": "Can professional laundry services treat stains on school uniforms?",
+          "answer": "Professional services can assess stains and determine an appropriate treatment based on the stain and garment. Complete stain removal cannot always be guaranteed because stain type, age and fabric can affect results."
+        },
+        {
+          "question": "Is professional laundry suitable for white school uniforms?",
+          "answer": "White garments can be professionally laundered, but the cleaning process should still consider fabric type, stains and garment-care instructions."
+        },
+        {
+          "question": "Can uniforms be returned ironed and ready to wear?",
+          "answer": "Depending on the selected service, professional uniform care can include cleaning, drying, finishing, ironing and folding."
+        },
+        {
+          "question": "Can parents arrange regular uniform pickup and delivery?",
+          "answer": "Scheduled pickup and delivery can be used to create a more predictable laundry routine depending on service availability."
+        },
+        {
+          "question": "Does TAERG provide school uniform care in Chennai?",
+          "answer": "TAERG Laundry in West Mogappair, Chennai, is focusing on professional garment-care solutions designed to make everyday laundry routines easier for families and parents."
+        }
+      ],
+      "minutes": 5
+    },
+    {
+      "slug": "softwash-wet-cleaning-how-it-works",
+      "title": "Softwash Wetcleaning how important is for you to know what exactly happens in Softwash",
+      "date": "2026-04-27",
+      "image": "/images/beautiful-female-employee-working-laundromat-shop-scaled.webp",
+      "blocks": [
+        {
+          "type": "h1",
+          "text": "Softwash Wetcleaning how important it is for you to know what exactly happens in Softwash."
+        },
+        {
+          "type": "h2",
+          "text": "Softwash Wet Cleaning: The Importance of Understanding What Really Happens to Your Garments"
+        },
+        {
+          "type": "p",
+          "text": "The brand name is checked before purchasing clothes. You choose the fabric type, You choose the color, You check the fit. For high-end garments, you might even read the directions about how to store and iron them . But what really happens to your garment when you give it to the cleaners? This is an important consideration. Particularly if it’s one of your beloved blazers, high-end shirt, silk saree, lehenga, designer wear or any other garment that means something to you. We at TAERG think professional care of your garments should not remain a mystery. Which brings us to Softwash Wet Cleaning."
+        },
+        {
+          "type": "h1",
+          "text": "What Exactly Is Professional Wet Cleaning?"
+        },
+        {
+          "type": "p",
+          "text": "This term may be somewhat confusing. Due to the fact that wet cleaning involves water, many clients naturally associate it with merely throwing their clothes in a washing machine. However, professional wet cleaning is not just another way of saying normal washing at home. Professional wet cleaning is a special form of water-based clothing cleaning technology that utilizes special equipment and detergents. Among other things, professional wet cleaning systems allow regulating certain parameters, such as: ● Water temperature ● Water level ● Mechanical effect ● Cleaning product dosage ● Washing cycle characteristics ● Drying conditionsThat level of control is one of the important differences between professional wet cleaning from regular washing."
+        },
+        {
+          "type": "h2",
+          "text": "Wet Cleaning Is Not Just About \"Cleaning With Water\""
+        },
+        {
+          "type": "p",
+          "text": "Both may utilize water. However, equating professional wet cleaning and Normal Home washing based on their utilization of water ignores the control of the process. Consider the following examples:Normal Home Washing Here, a consumer typically picks up washing-machine programs based on availability and washes multiple garments at once.Professional Wet Cleaning This may start with analysis of the garment followed by controlling the cleaning process accordingly. Thus, instead of asking, \"Is there any water involved in the process?\" One should rather ask, \"How is the water-based cleaning process controlled?\"Why Should You Care About Your Garment Care Process?Garments you wear can vary greatly in terms of care needs. For example, a cotton t-shirt and a blazer are not made alike. Similarly, a school uniform and an embroidered lehenga serve a different purpose and are not made similarly. An expensive shirt and silk saree react differently to moisture, mechanical action, heat, and finishing treatments.Professional garment care thus begins with understanding what garment is being cleaned."
+        },
+        {
+          "type": "p",
+          "text": "How Softwash Wet Cleaning Works While the exact process varies based on the garment and equipment used, professional garment care can involve several important stages.Step 1: Garment Inspection The first step of professional garment care takes place before the garment enters the machine. Garment can be inspected for: Fabric characteristics. Colour. Construction. Buttons and trims. Embellishments. Visible stains. Existing damage. Care information. This will help to understand the approach to garment care.Step 2: Understanding the Fabric and Construction Two garments may be visually similar, but still need different treatment. Construction matters. Professional care includes the evaluation of how the garment has been manufactured not only what color and what category it belongs to. This is especially true for structured and premium garments. Step 3: Stain Identification Not all stains are the same. Some common stains include: Food. Beverages. Sweat. Mud. Cosmetics. Oil-based substances. Ink and other marks. Type of the stain, how long it is present on the garment and its fabric can affect the approach.Step 4: Pre-Treatment When needed, certain stained areas may be pre-treated prior to the actual cleaning procedure. Rather than simply making the entire cleaning cycle more aggressive, targeted treatment can focus attention where it is required. Step 5: Controlled Water-Based CleaningThis is one of the key steps of professional wet cleaning. Rather than having all garments cleaned under the same washing conditions, professional systems allow the user to control several significant variables.Step 6: Controlled Mechanical Action Mechanical action is the term that describes how garments behave during the cleaning process. Not every type of garment requires vigorous agitation. Professional wet cleaning allows for better control of that behavior. Step 7: Specialised Cleaning Products Professional wet cleaning makes use of cleaning products that are meant for professional water-based cleaning of garments. Both the products and the dosing must be part of a controlled cleaning system rather than using some random amount of domestic detergent.Step 8: Controlled Drying Professional garment care does not end after the washing cycle is over. Drying is also an important factor. Heat, moisture, and drying time may affect the performance of the garment after the cleaning process. Professional processing takes into account the drying phase during garment care. Step 9: Professional Finishing After the garment has been cleaned and dried, some clothes will need professional finishing. For certain types of clothes, professional finishing could include: ➔ Pressing ➔ Shaping ➔ Steam finishing ➔ Ironing ➔ Presentation Preparation The end goal would be to prepare the garment for use by making sure it is ready to wear. Step 10: Final Inspection As the final step before returning the garment, the final inspection will help determine the outcome of the cleaning and finishing process."
+        },
+        {
+          "type": "h2",
+          "text": "Softwash Wet Cleaning vs Normal Washing"
+        },
+        {
+          "type": "p",
+          "text": "The biggest misconception is that wet cleaning is simply an expensive version of washing clothes.The difference is primarily about professional process control and garment-specific handling. A household washing machine is designed to make everyday laundry convenient. Professional wet-cleaning equipment is designed for trained garment-care operations where cleaning parameters can be managed more precisely.Neither statement means that every garment automatically requires professional wet cleaning.The appropriate method should depend on the individual garment.Wet Cleaning and Traditional Dry CleaningAnother frequently asked question is: “Aren’t wet cleaning and dry cleaning the same thing?” They aren’t, The first point of difference is that of the cleaning agent used.Professional wet cleaning uses water as its primary cleaning agent. Traditional dry cleaning makes use of a liquid solvent as its primary cleaning agent, rather than water. It shouldn’t be taken as a straightforward battle of the methods, though. Different clothes may require different cleaning methods. The question that needs to be asked is: “Which professional process is best for this particular piece of clothing?”The Importance of Water Temperature Water temperature plays a role in how well the clothes will be cleaned as well as the behaviour of the fabric or colour. Why Mechanical Action Is Important Cleanliness is not just about how much detergent comes into contact with the garment. Mechanical action is important too. However, not all garments can withstand the same amount of mechanical action. Improved process control enables professional cleaners to regulate this interaction better Why Dosage of Detergents Is ImportantJust using more detergent will not mean better cleaning results. In professional wet cleaning, consideration is made of the interaction between: Water - Chemistry of cleaning - Type of garment - Soil/stain - Cycle parameters - More detergent is not the goal here - The proper cleaning process.Why Drying Is Important in the Same Manner as Cleaning Of course, the customers will pay attention to washing. However, the garment should become dry after. The way it will be dried could affect the result.This is why professional wet cleaning should be regarded as a full process and not just as a washing machine cycle."
+        },
+        {
+          "type": "p",
+          "text": "What Garments Might Be Suitable for Professional Wet Cleaning?The suitability of the process will depend on the particular garment, care labels, materials, design, and dyeing of the garments. Following professional assessment of the garment, wet-cleaning might be suitable for a range of garments including: ● Premium shirts ● Executive wear ● Some blazers and structured garments ● School uniforms ● Kidswear ● Some traditional wear ● Some sarees ● Some designer wear ● Some other selected garments It would be wrong to assume that all garments need to undergo the same process. This is where garment assessment becomes particularly important.Premium Shirts and Executive Wear Professional clothes are usually put on often and require maintaining their look.Thus, the assessment and wet cleaning might be especially useful for executive garments.Traditional and Occasions Wear Traditional clothing may have several materials, colors, designs and methods of construction. When it comes to sarees, lehengas, and designer clothing, the right cleaning procedure needs to be found depending on the individual piece of clothing.School Uniforms and KidswearSchool uniforms are subjected to repeated washes due to continuous wear, sweating, dust, and dirt. Professional garment cleaning can make things easier for the parents to outsource the constant process of cleaning, drying and finishing of uniforms.Why Garment Finishing Is ImportantThink about getting your favorite shirt technically clean but creased. Cleanliness doesn't define the whole process of garment care. Finishing makes the process of preparing appropriate clothes for wearing possible. And this is the reason why professional garment cleaning may go beyond the machine process."
+        },
+        {
+          "type": "h2",
+          "text": "Five Questions You Should Ask Your Laundry Provider"
+        },
+        {
+          "type": "p",
+          "text": "Customers should feel comfortable asking: 1. What cleaning method will be used for my garment? 2. Why is that process suitable for this garment? 3. How will stains be assessed and treated? 4. How will the garment be dried? 5. How will it be finished before being returned? When you value your clothes, understanding their care shouldn't be considered unnecessary."
+        },
+        {
+          "type": "h2",
+          "text": "Why TAERG Talks About the Process"
+        },
+        {
+          "type": "p",
+          "text": "TAERG wants to move beyond the traditional laundry interaction:Give clothes → Get clothes back. Modern garment care should create greater awareness about what happens between those two moments. That means looking at:➔ The garment ➔ Its fabric ➔ Its construction ➔ Its stains ➔ The cleaning method ➔ The drying process ➔ The finishing requirements ➔ The final resultSoftwash Wet Cleaning at TAERGAt TAERG Laundry, our approach is centred around modern professional garment care. Softwash Wet Cleaning represents an important part of that thinking: understanding the garment first and using an appropriate controlled professional process based on its requirements. Because premium garment care shouldn't begin with pressing the machine's Start button"
+        },
+        {
+          "type": "p",
+          "text": "It should begin with understanding the garment. Know your clothes. Know their care. TAERG Laundry - Care Beyond Clean. Looking for professional garment care and Softwash Wet Cleaning in Chennai? Connect with TAERG Laundry, West Mogappair, to understand the appropriate care process for your garments."
+        },
+        {
+          "type": "h4",
+          "text": "PROFESSIONAL GARMENT CARE"
+        },
+        {
+          "type": "h2",
+          "text": "Need Professional Care for Your Garment?"
+        },
+        {
+          "type": "p",
+          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+        },
+        {
+          "type": "h2",
+          "text": "Questions About Garment Care?"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is Softwash Wet Cleaning?",
+          "answer": "Softwash Wet Cleaning is a professional water-based garment-care approach that uses specialised equipment, cleaning products and controlled processing conditions. It is different from simply running an ordinary household washing cycle."
+        },
+        {
+          "question": "Is wet cleaning the same as normal washing?",
+          "answer": "No. Although both processes use water, professional wet cleaning can provide greater control over factors such as temperature, mechanical action, cleaning chemistry and drying."
+        },
+        {
+          "question": "What is the difference between wet cleaning and dry cleaning?",
+          "answer": "Professional wet cleaning uses water as its primary cleaning medium. Traditional dry cleaning generally uses a liquid solvent. The appropriate method depends on the individual garment and its care requirements."
+        },
+        {
+          "question": "Is Softwash Wet Cleaning suitable for every garment?",
+          "answer": "No single cleaning process should automatically be assumed suitable for every garment. Fabric, construction, dyes, embellishments and care instructions should be considered first."
+        },
+        {
+          "question": "Can premium garments be professionally wet cleaned?",
+          "answer": "Some premium garments may be suitable for professional wet cleaning after appropriate assessment. The cleaning method should be selected based on the individual garment rather\nthan its price alone."
+        },
+        {
+          "question": "Why is garment inspection important?",
+          "answer": "Inspection can identify fabric characteristics, stains, trims, construction details, existing damage\nand other factors that may influence the cleaning process."
+        },
+        {
+          "question": "Why is controlled drying important?",
+          "answer": "Cleaning does not end when a garment leaves the washer. Appropriate drying and finishing can influence its shape, texture and final presentation."
+        },
+        {
+          "question": "Is wet cleaning environmentally friendly?",
+          "answer": "Professional wet cleaning is a water-based alternative to solvent-based cleaning for garments that are suitable for the process. Environmental impact, however, depends on several factors including equipment efficiency, water and energy consumption, cleaning chemistry and operating practices, so broad environmental claims should be considered carefully."
+        },
+        {
+          "question": "Can stains always be completely removed?",
+          "answer": "No professional cleaner should assume every stain can always be completely removed. Results depend on factors including the stain type, age, previous treatment, fabric and colour stability."
+        },
+        {
+          "question": "Where can I find Softwash Wet Cleaning in Chennai?",
+          "answer": "Customers looking for professional garment care can visit TAERG Laundry in West Mogappair, Chennai, and ask about the appropriate cleaning process for their garments."
+        }
+      ],
+      "minutes": 10
+    }
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/taerglaundry?igsi=bnN2aHAyOThvZHAy"
+  },
+  "source": "https://taerglaundry.com/",
+  "migratedAt": "2026-12-12T16:30:24.221Z",
+  "logo": "/images/TaerG-Laundry-PNG-e1787148317667.webp"
+}
