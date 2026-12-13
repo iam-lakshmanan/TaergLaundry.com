@@ -14,7 +14,7 @@ import { EnquiryForm } from "@/components/enquiry-form";
 export const metadata: Metadata = {
   title: "Contact & Book a Service",
   description:
-    "Book garment care with TAËRG Laundry in Nolambur, Chennai. Call +91 98407 72110 or prepare an enquiry for doorstep pickup.",
+    "Book garment care with TAERG Laundry in Nolambur, Chennai. Call +91 98407 72110 or prepare an enquiry for doorstep pickup.",
   alternates: { canonical: "/contact/" },
 };
 export default function ContactPage() {
@@ -74,7 +74,7 @@ export default function ContactPage() {
               </div>
             </div>
             <div className="contact-socials">
-              <span className="eyebrow">Follow TAËRG</span>
+              <span className="eyebrow">Follow TAERG</span>
               {socials.instagram && (
                 <a href={socials.instagram} target="_blank" rel="noreferrer">
                   <Camera size={17} />
@@ -110,7 +110,7 @@ export default function ContactPage() {
         <div className="container">
           <div>
             <span className="eyebrow">Find us</span>
-            <h2>Visit TAËRG Laundry.</h2>
+            <h2>Visit TAERG Laundry.</h2>
             <p>Your neighbourhood studio in Nolambur, Chennai.</p>
             <a
               className="text-link"

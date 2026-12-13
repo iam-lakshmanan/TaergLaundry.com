@@ -5,9 +5,9 @@ import { articles } from "@/lib/content";
 import { Breadcrumb } from "@/components/ui";
 import { ArrowUpRight } from "lucide-react";
 export const metadata: Metadata = {
-  title: "The TAËRG Journal",
+  title: "The TAERG Journal",
   description:
-    "Expert insights on fabrics, garment care, cleaning techniques and textile preservation. Explore the TAËRG Journal.",
+    "Expert insights on fabrics, garment care, cleaning techniques and textile preservation. Explore the TAERG Journal.",
   alternates: { canonical: "/blog/" },
 };
 export default function BlogPage() {
@@ -18,7 +18,7 @@ export default function BlogPage() {
           <Breadcrumb title="Journal" />
           <span className="eyebrow">A closer look at care</span>
           <h1>
-            The TAËRG
+            The TAERG
             <br />
             <em>Journal.</em>
           </h1>

@@ -6,18 +6,24 @@ import "lenis/dist/lenis.css";
 import "./globals.css";
 import { PageTransitions } from "@/components/page-transitions";
 import { SmoothScroll } from "@/components/smooth-scroll";
+import { EnquiryPopup } from "@/components/enquiry-popup";
 const sans = localFont({
-  src: "../../public/fonts/sans.ttf",
+  src: "../../public/fonts/roboto-variable.ttf",
   variable: "--font-sans",
+  weight: "100 900",
   display: "swap",
 });
 const serif = localFont({
   src: [
-    { path: "../../public/fonts/serif.ttf", style: "normal", weight: "400" },
     {
-      path: "../../public/fonts/serif-italic.ttf",
+      path: "../../public/fonts/playfair-variable.ttf",
+      style: "normal",
+      weight: "400 900",
+    },
+    {
+      path: "../../public/fonts/playfair-italic-variable.ttf",
       style: "italic",
-      weight: "400",
+      weight: "400 900",
     },
   ],
   variable: "--font-serif",
@@ -26,13 +32,13 @@ const serif = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://taerglaundry.com"),
   title: {
-    default: "TAËRG Laundry | Care Beyond Clean",
-    template: "%s | TAËRG Laundry",
+    default: "TAERG Laundry | Care Beyond Clean",
+    template: "%s | TAERG Laundry",
   },
   description:
     "India’s first pocket-sized live laundry. Professional SoftWash wet cleaning, premium garment care and doorstep pickup in Nolambur, Chennai.",
   openGraph: {
-    title: "TAËRG Laundry — Care Beyond Clean",
+    title: "TAERG Laundry — Care Beyond Clean",
     description:
       "Thoughtful care for everything you wear. Professional garment and home textile care in Chennai.",
     type: "website",
@@ -42,7 +48,7 @@ export const metadata: Metadata = {
         url: "/images/young-man-holding-hands-with-elegant-woman-going-down-steps-scaled.webp",
         width: 1200,
         height: 630,
-        alt: "TAËRG premium garment care",
+        alt: "TAERG premium garment care",
       },
     ],
   },
@@ -53,7 +59,7 @@ export default function RootLayout({
   const schema = {
     "@context": "https://schema.org",
     "@type": "DryCleaningOrLaundry",
-    name: "TAËRG Laundry",
+    name: "TAERG Laundry",
     url: "https://taerglaundry.com",
     telephone: contact.tel,
     email: contact.email,
@@ -81,6 +87,7 @@ export default function RootLayout({
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        <EnquiryPopup />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

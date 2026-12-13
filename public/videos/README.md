@@ -1,0 +1,1 @@
+The full-width home video carousel temporarily uses booking-confirmation-background.mp4. Add future MP4s here and list them in the slides array in src/app/page.tsx. With one film it loops; with multiple films it advances when each film ends.

@@ -43,10 +43,10 @@ export default async function ContentPage({
             parent={{ href: "/blog/", label: "Journal" }}
           />
           <div className="article-title-wrap">
-            <span className="eyebrow">The TAËRG Journal · Laundry</span>
+            <span className="eyebrow">The TAERG Journal · Laundry</span>
             <h1>{article.title}</h1>
             <div className="article-byline">
-              <span>By TAËRG Laundry</span>
+              <span>By TAERG Laundry</span>
               <span>
                 {new Date(article.date).toLocaleDateString("en-GB", {
                   day: "numeric",

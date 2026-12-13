@@ -31,10 +31,7 @@ export function PageTransitions() {
           if (!entry.isIntersecting) continue;
           current.unobserve(entry.target);
           const animation = entry.target.animate(
-            [
-              { translate: "0 14px" },
-              { translate: "0 0" },
-            ],
+            [{ translate: "0 14px" }, { translate: "0 0" }],
             { duration: 420, easing: "cubic-bezier(0.2, 0.7, 0.25, 1)" },
           );
           active.add(animation);
@@ -58,4 +55,3 @@ export function PageTransitions() {
 
   return null;
 }
-

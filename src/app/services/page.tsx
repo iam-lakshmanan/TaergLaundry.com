@@ -4,7 +4,7 @@ import { Breadcrumb } from "@/components/ui";
 export const metadata: Metadata = {
   title: "Our Services",
   description:
-    "Explore all eight TAËRG services: premium garments, traditional silk, wedding wear, executive and daily laundry, linen, curtains and carpets.",
+    "Explore all eight TAERG services: premium garments, traditional silk, wedding wear, executive and daily laundry, linen, curtains and carpets.",
   alternates: { canonical: "/services/" },
 };
 export default function ServicesPage() {

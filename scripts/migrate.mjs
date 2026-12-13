@@ -205,7 +205,7 @@ function replace(v) {
 }
 await fs.writeFile(
   "src/lib/content.json",
-  JSON.stringify(replace(data), null, 2),
+  JSON.stringify(replace(data), null, 2).replaceAll("TAËRG", "TAERG"),
 );
 await fs.mkdir("public/fonts", { recursive: true });
 for (const [family, file] of [

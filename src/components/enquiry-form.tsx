@@ -22,7 +22,7 @@ export function EnquiryForm() {
     const service =
       services.find((s) => s.slug === f.get("service"))?.title ||
       "Help choosing the right care";
-    const text = `Hello TAËRG! I’d like to enquire about ${service}.\n\nName: ${String(f.get("name")).trim()}\nPhone: ${String(f.get("phone")).trim()}\nEmail: ${String(f.get("email")).trim()}\nStreet address: ${String(f.get("address")).trim()}\n\n${String(f.get("message")).trim()}`;
+    const text = `Hello TAERG! I’d like to enquire about ${service}.\n\nName: ${String(f.get("name")).trim()}\nPhone: ${String(f.get("phone")).trim()}\nEmail: ${String(f.get("email")).trim()}\nStreet address: ${String(f.get("address")).trim()}\n\n${String(f.get("message")).trim()}`;
     setDraft({
       url: `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(text)}`,
       text,

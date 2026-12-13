@@ -5,7 +5,7 @@ import { Breadcrumb, ButtonLink } from "@/components/ui";
 export const metadata: Metadata = {
   title: "Our Story",
   description:
-    "Meet TAËRG, India’s first pocket-sized live laundry, and founder Shobana Prabhu. World-class garment care in your neighbourhood.",
+    "Meet TAERG, India’s first pocket-sized live laundry, and founder Shobana Prabhu. World-class garment care in your neighbourhood.",
   alternates: { canonical: "/about-us/" },
 };
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
           <Breadcrumb title="Our story" />
           <span className="eyebrow">{b[0]}</span>
           <h1>
-            TAËRG = GREAT,
+            TAERG = GREAT,
             <br />
             <em>reversed.</em>
           </h1>
@@ -28,7 +28,7 @@ export default function AboutPage() {
           <div className="story-image">
             <Image
               src={about.images[0]}
-              alt="TAËRG laundry studio in your neighbourhood"
+              alt="TAERG laundry studio in your neighbourhood"
               fill
               priority
               sizes="(max-width:800px) 100vw, 50vw"
@@ -40,7 +40,7 @@ export default function AboutPage() {
             <p>{b[3]}</p>
             <h3>{titleCase(b[4])}</h3>
             <p>{b[5]}</p>
-            <ButtonLink href={bookingUrl()}>Experience TAËRG</ButtonLink>
+            <ButtonLink href={bookingUrl()}>Experience TAERG</ButtonLink>
           </div>
         </div>
       </section>
@@ -63,7 +63,7 @@ export default function AboutPage() {
           <div className="founder-image">
             <Image
               src={about.images[1]}
-              alt="Shobana Prabhu, founder of TAËRG Laundry"
+              alt="Shobana Prabhu, founder of TAERG Laundry"
               fill
               sizes="(max-width:800px) 100vw, 40vw"
             />

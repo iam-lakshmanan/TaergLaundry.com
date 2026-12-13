@@ -1,6 +1,6 @@
 # TAERG Laundry
 
-A complete rebuild of the public TaergLaundry.com site using Next.js App Router, TypeScript and Tailwind CSS. The design uses the legacy off-white, navy and blue palette, editorial typography, and the original photography.
+A complete rebuild of the public TaergLaundry.com site using Next.js App Router, TypeScript and Tailwind CSS. The design uses a SoftWash Solution-inspired teal, blue and white palette, the original Taerg site's Playfair Display and Roboto typography, and the original photography.
 
 ## Run locally
 
@@ -17,9 +17,16 @@ The site includes Home, About, Contact, the journal and its four full articles, 
 
 Original service copy, founder story, testimonials, FAQs, brand labels, equipment images, contact details and full journal articles are stored in `src/lib/content.json`. Contact settings and helper types live in `src/lib/content.ts`. Seventy-three images are stored locally as optimized WebP files; fonts are also local, so the build and public pages do not depend on the legacy site or Google Fonts being online.
 
+
+## Home hero video
+
+The full-width home video carousel temporarily uses `public/videos/booking-confirmation-background.mp4`. To add or replace films later, update the `slides` array in `src/app/page.tsx` and place each MP4 in `public/videos/`. The carousel automatically advances when a film ends if it has multiple slides. A single film loops. Videos autoplay muted and inline, with a pause control and poster image while loading. Wide MP4s work best.
+
 ## Booking and contact
 
 Service-specific booking links preselect the appropriate service. The validated enquiry form prepares a message for the business WhatsApp number. Customers review it, continue to WhatsApp, and send it themselves. It does not store submissions, send email, or confirm bookings. Phone, email and Google Maps links are active. The legacy Terms of Use and Privacy Policy links both lead to Contact, matching the original site; no policy text has been invented.
+
+A compact callback form with name and mobile number appears in a sitewide dialog on first load. Closing it starts a 20-second timer before it opens again. The dialog can be closed with its button, Escape, or by clicking the backdrop. Submitting opens a prefilled WhatsApp message; the visitor taps Send there to request a callback. The full enquiry form remains on the Contact page.
 
 ## Checks
 

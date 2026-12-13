@@ -32,5 +32,5 @@ export function titleCase(text: string) {
   return text
     .toLowerCase()
     .replace(/(^|\s)([a-zà-ÿ])/g, (_, a, b) => a + b.toUpperCase())
-    .replace("Taërg", "TAËRG");
+    .replace("Taerg", "TAERG");
 }

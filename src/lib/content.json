@@ -26,8 +26,8 @@
     ],
     "faqs": [
       {
-        "question": "What makes TAËRG different from a regular laundry?",
-        "answer": "TAËRG focuses on understanding the garment before cleaning it. We consider the fabric, colour, construction, detailing and care requirements before selecting the appropriate cleaning and finishing process."
+        "question": "What makes TAERG different from a regular laundry?",
+        "answer": "TAERG focuses on understanding the garment before cleaning it. We consider the fabric, colour, construction, detailing and care requirements before selecting the appropriate cleaning and finishing process."
       },
       {
         "question": "What is Wet Cleaning?",
@@ -39,11 +39,11 @@
       },
       {
         "question": "Do you care for premium, bridal and delicate garments?",
-        "answer": "Yes. TAËRG provides specialised care for premium clothing, bridal and wedding wear, traditional garments, executive wear and delicate fabrics. Each garment is assessed individually before cleaning."
+        "answer": "Yes. TAERG provides specialised care for premium clothing, bridal and wedding wear, traditional garments, executive wear and delicate fabrics. Each garment is assessed individually before cleaning."
       },
       {
         "question": "How do I know which service my garment needs?",
-        "answer": "You don’t have to decide. Bring your garment to TAËRG or speak with our team, and we’ll help identify the appropriate care based on the garment and its requirements."
+        "answer": "You don’t have to decide. Bring your garment to TAERG or speak with our team, and we’ll help identify the appropriate care based on the garment and its requirements."
       }
     ]
   },
@@ -55,7 +55,7 @@
       "image": "/images/models-posing-with-curtain-chinese-new-year-scaled.webp",
       "hero": "/images/01-PREMIUM-GARMENT-CARE-1.webp",
       "subtitle": "Exceptional Clothes Deserve Exceptional Care.",
-      "intro": "Designer clothing, delicate fabrics and finely constructed garments need more than routine cleaning. TAËRG provides specialised care based on the fabric, construction, detailing and finish of each garment.",
+      "intro": "Designer clothing, delicate fabrics and finely constructed garments need more than routine cleaning. TAERG provides specialised care based on the fabric, construction, detailing and finish of each garment.",
       "label": "CARE FOR YOUR FINER WARDROBE",
       "heading": "Special Garments. Special Attention.",
       "categories": [
@@ -127,7 +127,7 @@
         }
       ],
       "ctaTitle": "Your Finest Garments Deserve Better Care.",
-      "ctaText": "From designer clothing and delicate fabrics to garments you simply can't afford to get wrong, TAËRG picks them up from your doorstep, gives them the care they require, and delivers them back professionally finished."
+      "ctaText": "From designer clothing and delicate fabrics to garments you simply can't afford to get wrong, TAERG picks them up from your doorstep, gives them the care they require, and delivers them back professionally finished."
     },
     {
       "slug": "bridal-wedding-garment-care",
@@ -136,7 +136,7 @@
       "image": "/images/araffes-blue-white-outfit-man-white-suit-scaled.webp",
       "hero": "/images/05-ETHNIC-WEDDING-CARE.webp",
       "subtitle": "Made for Celebrations. Cared for Beyond Them.",
-      "intro": "From silk sarees and lehengas to sherwanis and intricately embellished wedding wear, TAËRG provides specialised care for garments where fabric, detailing and finish matter.",
+      "intro": "From silk sarees and lehengas to sherwanis and intricately embellished wedding wear, TAERG provides specialised care for garments where fabric, detailing and finish matter.",
       "label": "CELEBRATION & TRADITION",
       "heading": "Care for Every Special Occasion.",
       "categories": [
@@ -208,7 +208,7 @@
         }
       ],
       "ctaTitle": "Your Special Garments. Picked Up & Cared For.",
-      "ctaText": "From treasured sarees and ethnic wear to bridal and wedding garments, TAËRG picks them up from your doorstep, provides specialised professional care, and delivers them back professionally finished."
+      "ctaText": "From treasured sarees and ethnic wear to bridal and wedding garments, TAERG picks them up from your doorstep, provides specialised professional care, and delivers them back professionally finished."
     },
     {
       "slug": "traditional-wear-care",
@@ -217,7 +217,7 @@
       "image": "/images/woman-sari-stands-front-building-scaled.webp",
       "hero": "/images/02-Traditional-Occasion-Wear.webp",
       "subtitle": "Tradition Deserves Thoughtful Care.",
-      "intro": "From silk sarees and veshtis to traditional occasion wear, TAËRG provides specialised care that considers the fabric, weave, zari, detailing and finish of every garment.",
+      "intro": "From silk sarees and veshtis to traditional occasion wear, TAERG provides specialised care that considers the fabric, weave, zari, detailing and finish of every garment.",
       "label": "TRADITION & HERITAGE",
       "heading": "Care for What You Treasure.",
       "categories": [
@@ -289,7 +289,7 @@
         }
       ],
       "ctaTitle": "Your Traditions. Picked Up & Cared For.",
-      "ctaText": "From treasured silk sarees to veshtis and traditional occasion wear, TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+      "ctaText": "From treasured silk sarees to veshtis and traditional occasion wear, TAERG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
     },
     {
       "slug": "executive-wear-care",
@@ -298,7 +298,7 @@
       "image": "/images/woman-blue-suit-stands-front-white-wall-1-scaled.webp",
       "hero": "/images/04-EXECUTIVE-WEAR-CARE-1.webp",
       "subtitle": "Look Sharp. Stay Ready.",
-      "intro": "From everyday office shirts to tailored suits and blazers, TAËRG provides professional garment care designed to keep your workwear clean, crisp and ready for the day ahead.",
+      "intro": "From everyday office shirts to tailored suits and blazers, TAERG provides professional garment care designed to keep your workwear clean, crisp and ready for the day ahead.",
       "label": "THE PROFESSIONAL WARDROBE",
       "heading": "Care That Works as Hard as You Do.",
       "categories": [
@@ -370,7 +370,7 @@
         }
       ],
       "ctaTitle": "Your Workwear. Picked Up & Ready to Wear.",
-      "ctaText": "From Monday shirts and trousers to suits and blazers, TAËRG picks up your executive wear from your doorstep, professionally cares for it, and delivers it back clean, crisp and ready for work."
+      "ctaText": "From Monday shirts and trousers to suits and blazers, TAERG picks up your executive wear from your doorstep, professionally cares for it, and delivers it back clean, crisp and ready for work."
     },
     {
       "slug": "daily-wear-care",
@@ -379,7 +379,7 @@
       "image": "/images/woman-walks-with-packages-after-shopping-uses-tablet-scaled.webp",
       "hero": "/images/03-DAILY-WEAR-LAUNDRY.webp",
       "subtitle": "Everyday Clothes. Better Care.",
-      "intro": "From office wear and college outfits to school uniforms and everyday essentials, TAËRG makes daily laundry easier with professional cleaning, stain care and finishing.",
+      "intro": "From office wear and college outfits to school uniforms and everyday essentials, TAERG makes daily laundry easier with professional cleaning, stain care and finishing.",
       "label": "MADE FOR EVERYDAY LIFE",
       "heading": "Whatever Your Day Looks Like, We’ll Take Care of the Laundry.",
       "categories": [
@@ -451,7 +451,7 @@
         }
       ],
       "ctaTitle": "Your Laundry. Picked Up, Cared For & Delivered.",
-      "ctaText": "From everyday workwear to school uniforms and weekend casuals, TAËRG takes care of it all — from your doorstep and back."
+      "ctaText": "From everyday workwear to school uniforms and weekend casuals, TAERG takes care of it all — from your doorstep and back."
     },
     {
       "slug": "home-corporate-linen-care",
@@ -460,7 +460,7 @@
       "image": "/images/white-towel-bed-decoration-with-white-bed-spread-with-large-picture-hotel-it-scaled.webp",
       "hero": "/images/06-HOME-CORPORATE-LINEN-CARE-1.webp",
       "subtitle": "Fresh Linen. Better Living.",
-      "intro": "From bedsheets and towels to table linen and other household textiles, TAËRG takes care of the everyday linen that keeps your home feeling fresh, clean and comfortable.",
+      "intro": "From bedsheets and towels to table linen and other household textiles, TAERG takes care of the everyday linen that keeps your home feeling fresh, clean and comfortable.",
       "label": "AROUND YOUR HOME",
       "heading": "Care for Every Corner of Your Home.",
       "categories": [
@@ -532,7 +532,7 @@
         }
       ],
       "ctaTitle": "Your Linen. Picked Up & Delivered Fresh.",
-      "ctaText": "Skip the bulky loads and growing laundry pile. TAËRG picks up your home linen from your doorstep, professionally cares for it, and delivers it back clean, fresh and neatly finished."
+      "ctaText": "Skip the bulky loads and growing laundry pile. TAERG picks up your home linen from your doorstep, professionally cares for it, and delivers it back clean, fresh and neatly finished."
     },
     {
       "slug": "premium-curtain-care",
@@ -541,7 +541,7 @@
       "image": "/images/background-red-silk-curtain-fabric-scaled.webp",
       "hero": "/images/07-PREMIUM-CURTAIN-CARE-1.webp",
       "subtitle": "Better Care for Every Drape.",
-      "intro": "From delicate sheers to heavy drapes and premium curtains, TAËRG provides professional curtain care based on the fabric, construction, lining and finish.",
+      "intro": "From delicate sheers to heavy drapes and premium curtains, TAERG provides professional curtain care based on the fabric, construction, lining and finish.",
       "label": "CURTAINS & DRAPES",
       "heading": "Care for Every Layer.",
       "categories": [
@@ -613,7 +613,7 @@
         }
       ],
       "ctaTitle": "Your Curtains. Picked Up & Cared For.",
-      "ctaText": "Skip the hassle of handling large curtains and heavy drapes. TAËRG picks them up from your doorstep, professionally cares for them, and delivers them back clean, fresh and neatly finished."
+      "ctaText": "Skip the hassle of handling large curtains and heavy drapes. TAERG picks them up from your doorstep, professionally cares for them, and delivers them back clean, fresh and neatly finished."
     },
     {
       "slug": "premium-carpet-cleaning",
@@ -622,7 +622,7 @@
       "image": "/images/cozy-living-room-with-intricate-oriental-rug-being-carefully-cleaned-scaled.webp",
       "hero": "/images/08-PREMIUM-CARPET-CLEANING-1.webp",
       "subtitle": "Deeper Care for Every Fibre.",
-      "intro": "From premium carpets and area rugs to delicate floor textiles, TAËRG provides professional care based on the fibre, weave, construction and condition of each piece.",
+      "intro": "From premium carpets and area rugs to delicate floor textiles, TAERG provides professional care based on the fibre, weave, construction and condition of each piece.",
       "label": "CARPETS & RUGS",
       "heading": "Care from Fibre to Finish.",
       "categories": [
@@ -694,22 +694,22 @@
         }
       ],
       "ctaTitle": "Your Carpets. Picked Up & Cared For.",
-      "ctaText": "Skip the hassle of handling large and heavy carpets. TAËRG picks them up from your doorstep, professionally cares for them, and delivers them back clean and refreshed."
+      "ctaText": "Skip the hassle of handling large and heavy carpets. TAERG picks them up from your doorstep, professionally cares for them, and delivers them back clean and refreshed."
     }
   ],
   "about": {
     "blocks": [
       "MORE THAN A NAME.",
-      "TAËRG = GREAT, REVERSED.",
+      "TAERG = GREAT, REVERSED.",
       "WORLD-CLASS LAUNDRY. RIGHT IN YOUR NEIGHBOURHOOD.",
-      "TAËRG is India’s 1st Pocket-Sized Live Laundry — a compact neighbourhood laundromat concept bringing world-class laundry technology and professional garment care closer to your doorstep. Powered by SoftWash WetCleaning, along with professional laundry and finishing technologies, TAËRG brings a completely different approach to everyday laundry and specialised garment care. From your daily wear to your most delicate, expensive and luxury garments, the objective remains the same:",
+      "TAERG is India’s 1st Pocket-Sized Live Laundry — a compact neighbourhood laundromat concept bringing world-class laundry technology and professional garment care closer to your doorstep. Powered by SoftWash WetCleaning, along with professional laundry and finishing technologies, TAERG brings a completely different approach to everyday laundry and specialised garment care. From your daily wear to your most delicate, expensive and luxury garments, the objective remains the same:",
       "THE RIGHT CARE FOR THE RIGHT FABRIC.",
-      "No more sending your finest garments somewhere far away and simply waiting for them to return. With TAËRG in your neighbourhood, professional laundry care becomes closer, smarter and more accessible.",
-      "HAVING TAËRG IN YOUR NEIGHBOURHOOD IS A BREATH OF FRESH AIR FOR YOUR FABRICS.",
+      "No more sending your finest garments somewhere far away and simply waiting for them to return. With TAERG in your neighbourhood, professional laundry care becomes closer, smarter and more accessible.",
+      "HAVING TAERG IN YOUR NEIGHBOURHOOD IS A BREATH OF FRESH AIR FOR YOUR FABRICS.",
       "MEET SHOBANA PRABHU.",
-      "Founder, TAËRG Laundry",
+      "Founder, TAERG Laundry",
       "From Mannargudi in the Delta region of Tamil Nadu, Shobana Prabhu’s journey in the laundry industry began in 2021, when the world was battling COVID-19 and hygiene had become more important than ever. She saw one of the most overlooked struggles of student and hostel life — laundry — and introduced the idea of bringing a world-class laundry facility inside college campuses, making laundry more hygienic, organised and convenient while helping institutions improve water savings and laundry discipline.",
-      "The concept was a success. But for Shobana, it was only the beginning. After successfully serving institutions, she saw an opportunity to bring the same standards of professional care, technology and hygiene into everyday life — right into the neighbourhood. That vision gave birth to TAËRG. Today, TAËRG is redefining traditional laundry with India’s 1st Pocket-Sized Laundromat, equipped with World’s Best SoftWash WetCleaning, bringing world-class garment care closer to people — from everyday clothing to special, expensive and luxury garments."
+      "The concept was a success. But for Shobana, it was only the beginning. After successfully serving institutions, she saw an opportunity to bring the same standards of professional care, technology and hygiene into everyday life — right into the neighbourhood. That vision gave birth to TAERG. Today, TAERG is redefining traditional laundry with India’s 1st Pocket-Sized Laundromat, equipped with World’s Best SoftWash WetCleaning, bringing world-class garment care closer to people — from everyday clothing to special, expensive and luxury garments."
     ],
     "images": [
       "/images/unnamed.webp",
@@ -777,7 +777,7 @@
         },
         {
           "type": "p",
-          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+          "text": "TAERG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
         },
         {
           "type": "h2",
@@ -920,7 +920,7 @@
         },
         {
           "type": "p",
-          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+          "text": "TAERG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
         },
         {
           "type": "h2",
@@ -1011,7 +1011,7 @@
         },
         {
           "type": "p",
-          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+          "text": "TAERG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
         },
         {
           "type": "h2",
@@ -1130,7 +1130,7 @@
         },
         {
           "type": "p",
-          "text": "TAËRG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
+          "text": "TAERG picks up your garments from your doorstep, provides specialised professional care, and delivers them back neatly finished."
         },
         {
           "type": "h2",

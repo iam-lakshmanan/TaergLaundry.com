@@ -18,76 +18,58 @@ import {
   JournalPreview,
 } from "@/components/ui";
 import { ServiceExplorer, Faqs } from "@/components/interactive";
+import { HeroVideoCarousel } from "@/components/hero-video-carousel";
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 export default function HomePage() {
   return (
     <>
       <section className="home-hero">
+        <HeroVideoCarousel
+          slides={[
+            {
+              src: "/videos/booking-confirmation-background.mp4",
+              poster: services[0].categories[0].image,
+              label: "Inside the TAERG Laundry studio",
+            },
+          ]}
+        />
         <div className="container home-hero-grid">
           <div className="hero-copy">
-            <span className="eyebrow">
-              <span className="tiny-star">✳</span> Care beyond clean
-            </span>
-            <h1>
-              India’s first
-              <br />
-              <em>pocket-sized</em>
-              <br />
-              live laundry.
-            </h1>
-            <p>{home.intro}</p>
-            <div className="hero-actions">
-              <ButtonLink href={bookingUrl()}>Book a service</ButtonLink>
-              <Link href="/services/" className="text-link">
-                Explore our care
-                <ArrowRight size={16} />
-              </Link>
-            </div>
-            <div className="hero-care-note">
-              <Flower2 size={26} strokeWidth={1} />
-              <div>
-                <strong>Exceptional care. Every thread.</strong>
-                <span>Powered by SoftWash WetCleaning</span>
-              </div>
-            </div>
-          </div>
-          <div className="hero-visual">
-            <div className="hero-photo">
-              <Image
-                src={services[0].categories[0].image}
-                alt="Thoughtfully cared-for premium garments"
-                fill
-                priority
-                sizes="(max-width:800px) 100vw, 50vw"
-              />
-              <div className="hero-image-caption">
-                <span>FOR THE PIECES YOU LOVE.</span>
-                <span>And the ones you live in.</span>
-              </div>
-            </div>
-            <div className="hero-inset">
-              <Image
-                src={services[5].image}
-                alt="Fresh white home linen"
-                fill
-                sizes="240px"
-              />
-            </div>
-            <div className="care-seal">
-              <Flower2 size={27} strokeWidth={1} />
-              <span>
-                THE RIGHT CARE
-                <br />
-                FOR THE RIGHT FABRIC
+            <div className="hero-heading">
+              <span className="eyebrow">
+                <span className="tiny-star">✳</span> Care beyond clean
               </span>
+              <h1>
+                India’s first
+                <br />
+                <em>pocket-sized</em>
+                <br />
+                live laundry.
+              </h1>
             </div>
-            <span className="visual-side-note">YOUR CLOTHES. OUR CRAFT.</span>
+            <div className="hero-support">
+              <p>{home.intro}</p>
+              <div className="hero-actions">
+                <ButtonLink href={bookingUrl()}>Book a service</ButtonLink>
+                <Link href="/services/" className="text-link">
+                  Explore our care
+                  <ArrowRight size={16} />
+                </Link>
+              </div>
+              <div className="hero-care-note">
+                <Flower2 size={26} strokeWidth={1} />
+                <div>
+                  <strong>Exceptional care. Every thread.</strong>
+                  <span>Powered by SoftWash WetCleaning</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
         <div className="container hero-bottom">
           <span>Thoughtful care, right in your neighbourhood.</span>
           <a href="#our-services">
-            Discover the TAËRG way
+            Discover the TAERG way
             <ArrowDown size={14} />
           </a>
           <span className="hero-edition">CHENNAI, INDIA</span>
@@ -128,7 +110,7 @@ export default function HomePage() {
           <div className="story-image">
             <Image
               src={about.images[0]}
-              alt="TAËRG neighbourhood laundry studio"
+              alt="TAERG neighbourhood laundry studio"
               fill
               sizes="(max-width:800px) 100vw, 50vw"
             />
@@ -139,7 +121,7 @@ export default function HomePage() {
           <div className="story-copy">
             <span className="eyebrow">More than a name</span>
             <h2>
-              TAËRG = GREAT,
+              TAERG = GREAT,
               <br />
               <em>reversed.</em>
             </h2>
@@ -211,28 +193,28 @@ export default function HomePage() {
             <figure>
               <span className="quote-mark">“</span>
               <blockquote>
-                TAËRG handled my silk sarees with great care. The pickup and
+                TAERG handled my silk sarees with great care. The pickup and
                 delivery made the entire experience convenient, and the garments
                 came back beautifully finished.
               </blockquote>
               <figcaption>
                 <span className="person-initials">PR</span>
                 <div>
-                  Priya Ramanathan<span>TAËRG customer</span>
+                  Priya Ramanathan<span>TAERG customer</span>
                 </div>
               </figcaption>
             </figure>
             <figure>
               <span className="quote-mark">“</span>
               <blockquote>
-                I regularly send my office wear and premium garments to TAËRG.
+                I regularly send my office wear and premium garments to TAERG.
                 The clothes come back clean, crisp and professionally finished,
                 and doorstep pickup makes it effortless.
               </blockquote>
               <figcaption>
                 <span className="person-initials">AK</span>
                 <div>
-                  Arjun Krishnan<span>TAËRG customer</span>
+                  Arjun Krishnan<span>TAERG customer</span>
                 </div>
               </figcaption>
             </figure>
@@ -250,7 +232,7 @@ export default function HomePage() {
             </h2>
             <p>
               {home.faqs.length
-                ? "Everything you need to know about how TAËRG cares for your clothes and textiles."
+                ? "Everything you need to know about how TAERG cares for your clothes and textiles."
                 : ""}
             </p>
             <Link href="/contact/" className="text-link">

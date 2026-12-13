@@ -79,7 +79,7 @@ export function Process({ service = services[0] }: { service?: Service }) {
     <section className="section process-section">
       <div className="container">
         <SectionHeading
-          label="The TAËRG difference"
+          label="The TAERG difference"
           title={service.processHeading}
           text="The right care for the right fabric."
         />
@@ -103,7 +103,7 @@ export function JournalPreview() {
       <div className="container">
         <SectionHeading
           label="Notes on thoughtful care"
-          title="The TAËRG Journal"
+          title="The TAERG Journal"
         >
           <Link className="text-link" href="/blog/">
             All stories
@@ -191,7 +191,7 @@ export function ServiceDetail({ service: s }: { service: Service }) {
           </div>
         </div>
       </section>
-      <section className="section">
+      <section className="section service-categories">
         <div className="container">
           <SectionHeading label={s.label} title={s.heading} />
           <div className="category-grid">
@@ -217,9 +217,6 @@ export function ServiceDetail({ service: s }: { service: Service }) {
           <div>
             <span className="eyebrow">Small details. Considered care.</span>
             <h2>{s.concernHeading}</h2>
-            <span className="large-asterisk" aria-hidden="true">
-              ✳
-            </span>
           </div>
           <div className="concerns-grid">
             {s.concerns.map((c, i) => (
