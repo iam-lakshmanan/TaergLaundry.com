@@ -2,13 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  ArrowDown,
   ArrowRight,
   ArrowUpRight,
   Flower2,
   Shirt,
   Truck,
-  Sparkles,
 } from "lucide-react";
 import { home, about, services, bookingUrl } from "@/lib/content";
 import {
@@ -19,6 +17,7 @@ import {
 } from "@/components/ui";
 import { ServiceExplorer, Faqs } from "@/components/interactive";
 import { HeroVideoCarousel } from "@/components/hero-video-carousel";
+import { QuickCallbackForm } from "@/components/quick-callback-form";
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 export default function HomePage() {
   return (
@@ -33,6 +32,34 @@ export default function HomePage() {
             },
           ]}
         />
+        <div className="care-strip">
+          <div className="container">
+            <span>
+              <Shirt size={19} strokeWidth={1.3} />
+              Fabric-specific care
+            </span>
+            <span>
+              <Flower2 size={19} strokeWidth={1.3} />
+              SoftWash technology
+            </span>
+            <span>Professional finishing</span>
+            <span>
+              <Truck size={19} strokeWidth={1.3} />
+              Doorstep pickup & delivery
+            </span>
+          </div>
+        </div>
+        <div className="container hero-callback">
+          <div className="hero-callback-heading">
+            <span className="eyebrow">Quick enquiry</span>
+            <h2>Let's care for your clothes.</h2>
+            <p>Choose your Chennai zone and request a call from our team.</p>
+          </div>
+          <QuickCallbackForm idPrefix="hero-enquiry" includeZone />
+          <p className="hero-callback-note">
+            Tap Send in WhatsApp to finish your callback request.
+          </p>
+        </div>
         <div className="container home-hero-grid">
           <div className="hero-copy">
             <div className="hero-heading">
@@ -66,35 +93,7 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-        <div className="container hero-bottom">
-          <span>Thoughtful care, right in your neighbourhood.</span>
-          <a href="#our-services">
-            Discover the TAERG way
-            <ArrowDown size={14} />
-          </a>
-          <span className="hero-edition">CHENNAI, INDIA</span>
-        </div>
       </section>
-      <div className="care-strip">
-        <div className="container">
-          <span>
-            <Shirt size={19} strokeWidth={1.3} />
-            Fabric-specific care
-          </span>
-          <span>
-            <Flower2 size={19} strokeWidth={1.3} />
-            SoftWash technology
-          </span>
-          <span>
-            <Sparkles size={19} strokeWidth={1.3} />
-            Professional finishing
-          </span>
-          <span>
-            <Truck size={19} strokeWidth={1.3} />
-            Doorstep pickup & delivery
-          </span>
-        </div>
-      </div>
       <section className="section" id="our-services">
         <div className="container">
           <SectionHeading

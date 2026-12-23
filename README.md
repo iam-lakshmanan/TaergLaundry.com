@@ -28,6 +28,8 @@ Service-specific booking links preselect the appropriate service. The validated 
 
 A compact callback form with name and mobile number appears in a sitewide dialog on first load. Closing it starts a 20-second timer before it opens again. The dialog can be closed with its button, Escape, or by clicking the backdrop. Submitting opens a prefilled WhatsApp message; the visitor taps Send there to request a callback. The full enquiry form remains on the Contact page.
 
+The home hero also has a compact callback form with a searchable list of Greater Chennai Corporation's 15 zones. Its location selection is included in the WhatsApp request. Zone names follow the Chennai District administration list: https://chennai.nic.in/about-district/administrative-setup/local-bodies/.
+
 ## Checks
 
 ```powershell

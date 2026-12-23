@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef, type FormEvent } from "react";
-import { Phone, Send, Sparkles, UserRound, X } from "lucide-react";
-import { contact } from "@/lib/content";
+import { useEffect, useRef } from "react";
+import { Sparkles, X } from "lucide-react";
+import { QuickCallbackForm } from "@/components/quick-callback-form";
 
 const REOPEN_DELAY_MS = 20_000;
 
@@ -26,20 +26,6 @@ export function EnquiryPopup() {
     reopenTimer.current = setTimeout(() => {
       if (dialog.current && !dialog.current.open) dialog.current.showModal();
     }, REOPEN_DELAY_MS);
-  };
-
-  const requestCallback = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    const form = event.currentTarget;
-    if (!form.reportValidity()) return;
-    const fields = new FormData(form);
-    const name = String(fields.get("name") || "").trim();
-    const phone = String(fields.get("phone") || "").trim();
-    const message = `Hello TAERG Laundry! Please call me about garment care.\n\nName: ${name}\nMobile: ${phone}`;
-    const url = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(message)}`;
-    requested.current = true;
-    window.open(url, "_blank", "noopener,noreferrer");
-    close();
   };
 
   return (
@@ -68,41 +54,13 @@ export function EnquiryPopup() {
         <p className="enquiry-popup-description">
           Leave your name and number. Our Chennai team can call you back.
         </p>
-        <form className="quick-enquiry-form" onSubmit={requestCallback}>
-          <label htmlFor="quick-enquiry-name">Your name</label>
-          <div className="quick-enquiry-field">
-            <UserRound size={21} aria-hidden="true" />
-            <input
-              id="quick-enquiry-name"
-              name="name"
-              autoComplete="name"
-              required
-              minLength={2}
-              maxLength={100}
-              placeholder="Enter your full name"
-            />
-          </div>
-          <label htmlFor="quick-enquiry-phone">Mobile number</label>
-          <div className="quick-enquiry-field">
-            <Phone size={21} aria-hidden="true" />
-            <input
-              id="quick-enquiry-phone"
-              name="phone"
-              type="tel"
-              inputMode="numeric"
-              autoComplete="tel-national"
-              required
-              pattern="[6-9][0-9]{9}"
-              minLength={10}
-              maxLength={10}
-              title="Enter a 10-digit Indian mobile number"
-              placeholder="Enter 10-digit mobile number"
-            />
-          </div>
-          <button className="quick-enquiry-submit" type="submit">
-            <Send size={18} aria-hidden="true" /> Request a callback
-          </button>
-        </form>
+        <QuickCallbackForm
+          idPrefix="popup-enquiry"
+          onSubmitted={() => {
+            requested.current = true;
+            close();
+          }}
+        />
         <p className="enquiry-popup-note">
           Tap Send in WhatsApp to finish your callback request.
         </p>
