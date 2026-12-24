@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Sparkles, X } from "lucide-react";
+import { X } from "lucide-react";
 import { QuickCallbackForm } from "@/components/quick-callback-form";
 
 const REOPEN_DELAY_MS = 20_000;
@@ -48,7 +48,7 @@ export function EnquiryPopup() {
           <X size={23} />
         </button>
         <span className="enquiry-popup-tag">
-          <Sparkles size={18} /> Quick enquiry
+          Quick enquiry
         </span>
         <h2>Care for your clothes starts here.</h2>
         <p className="enquiry-popup-description">

@@ -439,9 +439,10 @@ svg {
   justify-content: space-between;
   padding-block: 23px;
 }
-.care-strip span {
-  display: flex;
-  gap: 12px;
+.care-strip .care-item {
+  display: grid;
+  grid-template-columns: 19px minmax(0, auto);
+  column-gap: 12px;
   align-items: center;
   font-size: 1.0325rem;
 }
@@ -1645,7 +1646,7 @@ svg {
     grid-template-columns: 1fr 1fr;
     gap: 18px;
   }
-  .care-strip span {
+  .care-strip .care-item {
     font-size: 0.885rem;
   }
   .section {
@@ -2005,12 +2006,17 @@ svg {
     gap: 19px 12px;
     padding-block: 22px;
   }
-  .care-strip span {
+  .care-strip .care-item {
     font-size: 0.8112rem;
-    gap: 8px;
+    column-gap: 8px;
+    grid-template-columns: 17px minmax(0, 1fr);
+    align-items: start;
+    line-height: 1.45;
   }
   .care-strip svg {
     width: 17px;
+    height: 17px;
+    margin-top: 1px;
   }
   .section {
     padding-block: 55px;
@@ -2851,6 +2857,7 @@ main h3 { color: var(--brand-blue); }
   position: relative;
   width: 100%;
   height: clamp(430px, 45vw, 750px);
+  margin-bottom: 30px;
   overflow: hidden;
   background: #183b4b;
 }
@@ -3057,7 +3064,6 @@ main h3 { color: var(--brand-blue); }
   display: inline-flex;
   align-items: center;
   align-self: flex-start;
-  gap: 10px;
   padding: 7px 13px;
   border: 1px solid #a9e1f3;
   border-radius: 999px;
@@ -3256,7 +3262,7 @@ main h3 em,
   position: fixed;
   left: 22px;
   right: 22px;
-  bottom: 24px;
+  bottom: 36px;
   z-index: 40;
   display: flex;
   align-items: flex-end;
@@ -3346,7 +3352,7 @@ main h3 em,
   100% { opacity: 0; transform: scale(1.16); }
 }
 @media (max-width: 600px) {
-  .floating-actions { left: 14px; right: 14px; bottom: 17px; }
+  .floating-actions { left: 14px; right: 14px; bottom: 28px; }
   .floating-action { width: 56px; height: 56px; }
   .floating-action svg { width: 27px; height: 27px; }
   .floating-action-pickup .pickup-van { width: 40px; height: 31px; }

@@ -4,6 +4,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
+  BadgeCheck,
   Flower2,
   Shirt,
   Truck,
@@ -34,19 +35,22 @@ export default function HomePage() {
         />
         <div className="care-strip">
           <div className="container">
-            <span>
+            <div className="care-item">
               <Shirt size={19} strokeWidth={1.3} />
-              Fabric-specific care
-            </span>
-            <span>
+              <span>Fabric-specific care</span>
+            </div>
+            <div className="care-item">
               <Flower2 size={19} strokeWidth={1.3} />
-              SoftWash technology
-            </span>
-            <span>Professional finishing</span>
-            <span>
+              <span>SoftWash technology</span>
+            </div>
+            <div className="care-item">
+              <BadgeCheck size={19} strokeWidth={1.3} />
+              <span>Professional finishing</span>
+            </div>
+            <div className="care-item">
               <Truck size={19} strokeWidth={1.3} />
-              Doorstep pickup & delivery
-            </span>
+              <span>Doorstep pickup &amp; delivery</span>
+            </div>
           </div>
         </div>
         <div className="container hero-callback">
