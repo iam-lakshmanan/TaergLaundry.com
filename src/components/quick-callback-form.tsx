@@ -2,7 +2,7 @@
 
 import { useRef, type FormEvent } from "react";
 import { ChevronDown, MapPin, Phone, Send, UserRound } from "lucide-react";
-import { contact } from "@/lib/content";
+import { contact, serviceEnquiryMessage } from "@/lib/content";
 
 // Greater Chennai Corporation's fifteen administrative zones.
 export const CHENNAI_ZONES = [
@@ -52,7 +52,7 @@ export function QuickCallbackForm({
       return;
     }
     if (!form.reportValidity()) return;
-    const message = `Hello TAERG Laundry! Please call me about garment care.\n\nName: ${name}\nMobile: ${phone}${zone ? `\nChennai zone: ${zone}` : ""}`;
+    const message = `${serviceEnquiryMessage}\n\nName: ${name}\nMobile: ${phone}${zone ? `\nChennai zone: ${zone}` : ""}`;
     window.open(
       `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(message)}`,
       "_blank",

@@ -20,7 +20,7 @@ Original service copy, founder story, testimonials, FAQs, brand labels, equipmen
 
 ## Home hero video
 
-The full-width home video carousel temporarily uses `public/videos/booking-confirmation-background.mp4`. To add or replace films later, update the `slides` array in `src/app/page.tsx` and place each MP4 in `public/videos/`. The carousel automatically advances when a film ends if it has multiple slides. A single film loops. Videos autoplay muted and inline, with a pause control and poster image while loading. Wide MP4s work best.
+The full-width home video carousel temporarily uses `public/videos/booking-confirmation-background.mp4`. To add or replace films later, update the `slides` array in `src/app/page.tsx` and place each MP4 in `public/videos/`. The carousel automatically advances when a film ends if it has multiple slides. A single film loops. Videos autoplay muted and inline, with a poster image while loading. Wide MP4s work best.
 
 ## Booking and contact
 

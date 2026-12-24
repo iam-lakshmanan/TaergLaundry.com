@@ -897,25 +897,6 @@ svg {
 .back-top {
   margin-left: 28px;
 }
-.whatsapp-float {
-  position: fixed;
-  right: 25px;
-  bottom: 22px;
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  padding: 12px 16px;
-  background: var(--paper);
-  border: 1px solid #cce6ef;
-  border-radius: 40px;
-  z-index: 40;
-  box-shadow: 0 4px 20px #0c3f5512;
-  font-size: 0.885rem;
-}
-.whatsapp-float:hover {
-  background: var(--mist);
-  transform: translateY(-2px);
-}
 .page-intro {
   padding: 25px 0 75px;
   background: var(--cream);
@@ -1805,14 +1786,6 @@ svg {
     justify-content: end;
   }
   .back-top {
-    display: none;
-  }
-  .whatsapp-float {
-    right: 16px;
-    bottom: 16px;
-    padding: 12px;
-  }
-  .whatsapp-float > span {
     display: none;
   }
   .page-intro {
@@ -3245,4 +3218,143 @@ main h3 em,
 
 @media (max-width: 800px) {
   .site-header .navbar > .nav-book { display: none; }
+}
+
+/* Subtle motion for the popup's WhatsApp CTA. */
+.enquiry-popup .quick-enquiry-submit {
+  position: relative;
+  overflow: hidden;
+}
+.enquiry-popup .quick-enquiry-submit::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 34%, #ffffff5c 50%, transparent 66%);
+  transform: translateX(-150%);
+  animation: popup-cta-sheen 4.2s ease-in-out infinite;
+  pointer-events: none;
+}
+.enquiry-popup .quick-enquiry-submit svg {
+  transition: transform .25s ease;
+}
+.enquiry-popup .quick-enquiry-submit:hover svg,
+.enquiry-popup .quick-enquiry-submit:focus-visible svg {
+  transform: translate(3px, -3px);
+}
+.enquiry-popup .quick-enquiry-submit:hover::after,
+.enquiry-popup .quick-enquiry-submit:focus-visible::after { opacity: 0; }
+@keyframes popup-cta-sheen {
+  0%, 55% { transform: translateX(-150%); }
+  82%, 100% { transform: translateX(150%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enquiry-popup .quick-enquiry-submit::after { animation: none; }
+  .enquiry-popup .quick-enquiry-submit svg { transition: none; }
+}
+
+.floating-actions {
+  position: fixed;
+  left: 22px;
+  right: 22px;
+  bottom: 24px;
+  z-index: 40;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.floating-action {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 66px;
+  height: 66px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 7px 24px #0c3f553d;
+  animation: floating-bob 3.2s ease-in-out infinite;
+  pointer-events: auto;
+}
+.floating-action::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  opacity: 0;
+  animation: floating-ring 2.5s ease-out infinite;
+  pointer-events: none;
+}
+.floating-action-whatsapp { color: #20b95d; }
+.floating-action-whatsapp svg { animation: whatsapp-beat 2.2s ease-in-out infinite; }
+.floating-action-pickup {
+  color: var(--brand-blue);
+  background: linear-gradient(145deg, #fff, #eaf7fc);
+  animation-delay: -.7s;
+}
+.floating-action-pickup::before { animation-delay: -1s; }
+.floating-action-pickup .pickup-van { animation: pickup-drive 2.6s ease-in-out infinite; }
+.pickup-wheel { animation: pickup-wheel-spin 1.1s linear infinite; }
+.pickup-speed-line { animation: pickup-speed 1.3s ease-in-out infinite; }
+.floating-action-label {
+  position: absolute;
+  right: calc(100% + 13px);
+  top: 50%;
+  transform: translate(8px, -50%);
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: var(--ink);
+  color: #fff;
+  font-size: .8rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.floating-action-whatsapp .floating-action-label {
+  left: calc(100% + 13px);
+  right: auto;
+  transform: translate(-8px, -50%);
+}
+.floating-action:hover,
+.floating-action:focus-visible { animation-play-state: paused; box-shadow: 0 9px 27px #0c3f5550; }
+.floating-action:hover .floating-action-label,
+.floating-action:focus-visible .floating-action-label { opacity: 1; transform: translate(0, -50%); }
+@keyframes floating-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+@keyframes whatsapp-beat {
+  0%, 48%, 100% { transform: scale(1) rotate(0); }
+  16% { transform: scale(1.17) rotate(-9deg); }
+  30% { transform: scale(1.08) rotate(7deg); }
+}
+@keyframes pickup-drive {
+  0%, 25%, 100% { transform: translateX(0) rotate(0); }
+  42% { transform: translateX(3px) rotate(-3deg); }
+  58% { transform: translateX(-2px) rotate(2deg); }
+  72% { transform: translateX(2px) rotate(-1deg); }
+}
+@keyframes pickup-wheel-spin { to { transform: rotate(360deg); } }
+@keyframes pickup-speed {
+  0%, 25%, 100% { opacity: .25; transform: translateX(2px); }
+  55% { opacity: 1; transform: translateX(-2px); }
+}
+@keyframes floating-ring {
+  0% { opacity: .4; transform: scale(.86); }
+  100% { opacity: 0; transform: scale(1.16); }
+}
+@media (max-width: 600px) {
+  .floating-actions { left: 14px; right: 14px; bottom: 17px; }
+  .floating-action { width: 56px; height: 56px; }
+  .floating-action svg { width: 27px; height: 27px; }
+  .floating-action-pickup .pickup-van { width: 40px; height: 31px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-action,
+  .floating-action::before,
+  .floating-action svg,
+  .pickup-wheel,
+  .pickup-speed-line { animation: none; }
 }

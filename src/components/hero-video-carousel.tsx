@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 type VideoSlide = {
   src: string;
@@ -11,17 +11,12 @@ type VideoSlide = {
 
 export function HeroVideoCarousel({ slides }: { slides: VideoSlide[] }) {
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
   const video = useRef<HTMLVideoElement>(null);
   const slide = slides[active];
 
   useEffect(() => {
-    if (paused) {
-      video.current?.pause();
-    } else {
-      void video.current?.play().catch(() => {});
-    }
-  }, [active, paused]);
+    void video.current?.play().catch(() => {});
+  }, [active]);
 
   if (!slide) return null;
 
@@ -52,42 +47,24 @@ export function HeroVideoCarousel({ slides }: { slides: VideoSlide[] }) {
       >
         <source src={slide.src} type="video/mp4" />
       </video>
-      <div className="hero-carousel-controls">
-        {slides.length > 1 && (
-          <>
-            <button
-              type="button"
-              onClick={() => move(-1)}
-              aria-label="Previous video"
-            >
-              <ChevronLeft size={20} />
-            </button>
-            <span aria-live="polite">
-              {String(active + 1).padStart(2, "0")} /{" "}
-              {String(slides.length).padStart(2, "0")}
-            </span>
-            <button
-              type="button"
-              onClick={() => move(1)}
-              aria-label="Next video"
-            >
-              <ChevronRight size={20} />
-            </button>
-          </>
-        )}
-        <button
-          type="button"
-          onClick={() => setPaused((value) => !value)}
-          aria-label={paused ? "Play video" : "Pause video"}
-          aria-pressed={paused}
-        >
-          {paused ? (
-            <Play size={18} fill="currentColor" />
-          ) : (
-            <Pause size={18} fill="currentColor" />
-          )}
-        </button>
-      </div>
+      {slides.length > 1 && (
+        <div className="hero-carousel-controls">
+          <button
+            type="button"
+            onClick={() => move(-1)}
+            aria-label="Previous video"
+          >
+            <ChevronLeft size={20} />
+          </button>
+          <span aria-live="polite">
+            {String(active + 1).padStart(2, "0")} /{" "}
+            {String(slides.length).padStart(2, "0")}
+          </span>
+          <button type="button" onClick={() => move(1)} aria-label="Next video">
+            <ChevronRight size={20} />
+          </button>
+        </div>
+      )}
     </div>
   );
 }
